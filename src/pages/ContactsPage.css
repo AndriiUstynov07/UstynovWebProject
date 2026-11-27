@@ -1,0 +1,46 @@
+.contacts {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  gap: 24px;
+  align-items: stretch;
+}
+
+.contacts__info {
+  padding: 20px;
+}
+
+.contacts__info h2 {
+  font-size: 20px;
+}
+
+.contacts__list {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 8px 16px;
+  margin: 0 0 16px;
+}
+
+.contacts__list dt {
+  color: var(--color-muted);
+}
+
+.contacts__list dd {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.contacts__note {
+  margin: 0;
+  color: var(--color-muted);
+}
+
+.contacts__map .map-view__map {
+  height: 100%;
+  min-height: 380px;
+}
+
+@media (max-width: 800px) {
+  .contacts {
+    grid-template-columns: 1fr;
+  }
+}
