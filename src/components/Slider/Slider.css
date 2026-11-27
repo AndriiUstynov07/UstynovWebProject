@@ -1,0 +1,131 @@
+.slider {
+  position: relative;
+  height: clamp(130px, 24vh, 240px);
+  overflow: hidden;
+  background: var(--color-primary-dark);
+}
+
+.slider__track {
+  display: flex;
+  height: 100%;
+  transition: transform 0.6s ease;
+}
+
+.slider__slide {
+  position: relative;
+  flex: 0 0 100%;
+  height: 100%;
+}
+
+.slider__image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.slider__slide::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(10, 30, 25, 0.75) 0%, rgba(10, 30, 25, 0.15) 70%);
+}
+
+.slider__caption {
+  position: absolute;
+  z-index: 1;
+  left: 56px;
+  right: 30%;
+  bottom: 32px;
+  color: #fff;
+}
+
+.slider__title {
+  margin: 0;
+  font-size: clamp(18px, 3vw, 30px);
+  font-weight: 700;
+}
+
+.slider__text {
+  margin: 4px 0 0;
+  font-size: clamp(13px, 1.6vw, 17px);
+  opacity: 0.9;
+}
+
+.slider__arrow {
+  position: absolute;
+  z-index: 2;
+  top: 50%;
+  width: 36px;
+  height: 36px;
+  margin-top: -18px;
+  border: none;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.25);
+  color: #fff;
+  font-size: 24px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.slider__arrow:hover {
+  background: rgba(255, 255, 255, 0.45);
+}
+
+.slider__arrow--prev {
+  left: 10px;
+}
+
+.slider__arrow--next {
+  right: 10px;
+}
+
+.slider__dots {
+  position: absolute;
+  z-index: 2;
+  left: 0;
+  right: 0;
+  bottom: 10px;
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+}
+
+.slider__dot {
+  width: 10px;
+  height: 10px;
+  padding: 0;
+  border: none;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.5);
+  cursor: pointer;
+}
+
+.slider__dot--active {
+  background: var(--color-accent);
+}
+
+@media (max-width: 600px) {
+  .slider__caption {
+    right: 56px;
+  }
+
+  .slider__text {
+    display: none;
+  }
+}
+
+@media (max-height: 500px) {
+  .slider {
+    height: 90px;
+  }
+
+  .slider__text {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .slider__track {
+    transition: none;
+  }
+}

@@ -1,0 +1,29 @@
+.layout {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  height: 100dvh;
+  overflow: hidden;
+}
+
+.layout__header {
+  position: relative;
+  z-index: 100;
+  flex: none;
+}
+
+/* Контент займає весь простір, що лишився після шапки і крихт */
+.layout__content {
+  display: flex;
+  flex-direction: column;
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow-x: hidden;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+.layout__page {
+  flex: 1 0 auto;
+  min-width: 0;
+}

@@ -1,0 +1,23 @@
+.footer {
+  flex: none;
+  background: var(--color-text);
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 14px;
+}
+
+.footer__inner {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px 24px;
+  padding-top: 18px;
+  padding-bottom: 18px;
+}
+
+.footer p {
+  margin: 0;
+}
+
+.footer a {
+  color: #fff;
+}
