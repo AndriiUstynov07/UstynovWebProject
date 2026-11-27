@@ -1,0 +1,117 @@
+.excursion-card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  overflow: hidden;
+  transition:
+    transform 0.15s,
+    box-shadow 0.15s;
+}
+
+.excursion-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-strong);
+}
+
+.excursion-card__image-link {
+  position: relative;
+  display: block;
+  aspect-ratio: 16 / 10;
+  background: var(--color-primary-light);
+}
+
+.excursion-card__image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.excursion-card__badge {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  padding: 3px 10px;
+  border-radius: 20px;
+  background: var(--color-primary);
+  color: #fff;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.excursion-card__badge--bus {
+  background: #2c5d8f;
+}
+
+.excursion-card__badge--museum {
+  background: #7a4b8c;
+}
+
+.excursion-card__badge--event {
+  background: #b5562b;
+}
+
+.excursion-card__body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  padding: 14px 16px 16px;
+}
+
+.excursion-card__title {
+  margin: 0 0 6px;
+  font-size: 17px;
+}
+
+.excursion-card__title a {
+  color: var(--color-text);
+  text-decoration: none;
+}
+
+.excursion-card__title a:hover {
+  color: var(--color-primary);
+}
+
+.excursion-card__meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 12px;
+  margin: 0 0 8px;
+  font-size: 13px;
+  color: var(--color-muted);
+}
+
+.excursion-card__text {
+  flex: 1;
+  margin: 0 0 12px;
+  font-size: 14px;
+}
+
+.excursion-card__footer {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 8px;
+  padding-top: 10px;
+  border-top: 1px solid var(--color-border);
+}
+
+.excursion-card__session {
+  display: flex;
+  flex-direction: column;
+  font-size: 13px;
+}
+
+.excursion-card__seats {
+  color: var(--color-primary);
+  font-weight: 600;
+}
+
+.excursion-card__no-seats {
+  color: var(--color-danger);
+}
+
+.excursion-card__price {
+  font-size: 18px;
+  font-weight: 700;
+  white-space: nowrap;
+}

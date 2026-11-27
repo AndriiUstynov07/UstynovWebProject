@@ -5,6 +5,15 @@ export const EXCURSION_TYPES = {
   event: 'Подія',
 };
 
+export const EXCURSION_TYPES_PLURAL = {
+  walking: 'Пішохідні',
+  bus: 'Автобусні',
+  museum: 'Музейні',
+  event: 'Події',
+};
+
+export const PRICE_LIMITS = [500, 1000, 1500];
+
 export const LANGUAGES = {
   uk: 'Українська',
   en: 'English',

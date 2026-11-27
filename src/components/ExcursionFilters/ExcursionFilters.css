@@ -1,0 +1,32 @@
+.filters {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+  gap: 14px;
+  padding: 18px;
+}
+
+.filters__search {
+  grid-column: 1 / -1;
+}
+
+.filters__bottom {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  grid-column: 1 / -1;
+}
+
+.filters__checkbox {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+
+.filters__checkbox input {
+  width: 18px;
+  height: 18px;
+  accent-color: var(--color-primary);
+}

@@ -39,6 +39,14 @@
   margin: 0 0 12px;
 }
 
+.safe-image__fallback {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--color-primary-light);
+  font-size: 40px;
+}
+
 .empty-state {
   padding: 40px 16px;
   text-align: center;

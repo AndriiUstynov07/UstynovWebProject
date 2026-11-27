@@ -1,0 +1,14 @@
+.excursions__list-anchor {
+  scroll-margin-top: 16px;
+}
+
+.excursions__summary {
+  margin: 20px 0 14px;
+  color: var(--color-muted);
+}
+
+.excursions__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr));
+  gap: 20px;
+}
