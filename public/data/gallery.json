@@ -1,0 +1,128 @@
+[
+  {
+    "id": "photo-1",
+    "title": "Софійська площа",
+    "width": 1200,
+    "height": 800,
+    "src": "https://picsum.photos/seed/gallery-1/1200/800"
+  },
+  {
+    "id": "photo-2",
+    "title": "Подільські дворики",
+    "width": 600,
+    "height": 900,
+    "src": "https://picsum.photos/seed/gallery-2/600/900"
+  },
+  {
+    "id": "photo-3",
+    "title": "Ранок над Дніпром",
+    "width": 1600,
+    "height": 600,
+    "src": "https://picsum.photos/seed/gallery-3/1600/600"
+  },
+  {
+    "id": "photo-4",
+    "title": "Львівська ратуша",
+    "width": 500,
+    "height": 500,
+    "src": "https://picsum.photos/seed/gallery-4/500/500"
+  },
+  {
+    "id": "photo-5",
+    "title": "Кав’ярня на Вірменській",
+    "width": 900,
+    "height": 1400,
+    "src": "https://picsum.photos/seed/gallery-5/900/1400"
+  },
+  {
+    "id": "photo-6",
+    "title": "Карпатська полонина",
+    "width": 1400,
+    "height": 1000,
+    "src": "https://picsum.photos/seed/gallery-6/1400/1000"
+  },
+  {
+    "id": "photo-7",
+    "title": "Водоспад Шипіт",
+    "width": 800,
+    "height": 1200,
+    "src": "https://picsum.photos/seed/gallery-7/800/1200"
+  },
+  {
+    "id": "photo-8",
+    "title": "Кам’янецька фортеця",
+    "width": 2000,
+    "height": 900,
+    "src": "https://picsum.photos/seed/gallery-8/2000/900"
+  },
+  {
+    "id": "photo-9",
+    "title": "Одеська набережна",
+    "width": 700,
+    "height": 700,
+    "src": "https://picsum.photos/seed/gallery-9/700/700"
+  },
+  {
+    "id": "photo-10",
+    "title": "Чернівецький університет",
+    "width": 1000,
+    "height": 600,
+    "src": "https://picsum.photos/seed/gallery-10/1000/600"
+  },
+  {
+    "id": "photo-11",
+    "title": "Софіївський парк",
+    "width": 640,
+    "height": 960,
+    "src": "https://picsum.photos/seed/gallery-11/640/960"
+  },
+  {
+    "id": "photo-12",
+    "title": "Різдвяний ярмарок",
+    "width": 1800,
+    "height": 1200,
+    "src": "https://picsum.photos/seed/gallery-12/1800/1200"
+  },
+  {
+    "id": "photo-13",
+    "title": "Вечірній Хрещатик",
+    "width": 1200,
+    "height": 800,
+    "src": "https://picsum.photos/seed/gallery-13/1200/800"
+  },
+  {
+    "id": "photo-14",
+    "title": "Личаківський цвинтар",
+    "width": 600,
+    "height": 900,
+    "src": "https://picsum.photos/seed/gallery-14/600/900"
+  },
+  {
+    "id": "photo-15",
+    "title": "Ужгородський замок",
+    "width": 1600,
+    "height": 600,
+    "src": "https://picsum.photos/seed/gallery-15/1600/600"
+  },
+  {
+    "id": "photo-16",
+    "title": "Пирогів",
+    "width": 500,
+    "height": 500,
+    "src": "https://picsum.photos/seed/gallery-16/500/500"
+  },
+  {
+    "id": "photo-17",
+    "title": "Високий замок",
+    "width": 900,
+    "height": 1400,
+    "src": "https://picsum.photos/seed/gallery-17/900/1400"
+  },
+  {
+    "id": "photo-18",
+    "title": "Потьомкінські сходи",
+    "width": 1400,
+    "height": 1000,
+    "src": "https://picsum.photos/seed/gallery-18/1400/1000"
+  }
+]

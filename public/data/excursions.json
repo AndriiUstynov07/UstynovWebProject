@@ -1,0 +1,2674 @@
+[
+  {
+    "id": "kyiv-old-town",
+    "title": "Старий Київ: від Золотих воріт до Софії",
+    "type": "walking",
+    "city": "Київ",
+    "duration": 2.5,
+    "price": 450,
+    "languages": [
+      "uk",
+      "en"
+    ],
+    "rating": 4.8,
+    "reviews": 49,
+    "guideId": "olena",
+    "image": "https://picsum.photos/seed/kyiv-old-town/800/500",
+    "shortDescription": "Найдавніша частина міста: княжі легенди, Ярославове місто і дзвіниця Софії.",
+    "description": "Найдавніша частина міста: княжі легенди, Ярославове місто і дзвіниця Софії. Екскурсію проводить досвідчений гід бюро «Стежки». Група невелика, тому кожен встигне поставити запитання і зробити фото.",
+    "program": [
+      "Зустріч з гідом у точці старту",
+      "Прогулянка маршрутом з зупинками біля ключових пам’яток",
+      "Історії, легенди та цікаві факти",
+      "Час для фото та запитань"
+    ],
+    "startPoint": {
+      "name": "Золоті ворота",
+      "lat": 50.4487,
+      "lng": 30.5134
+    },
+    "sessions": [
+      {
+        "id": "kyiv-old-town-1",
+        "start": "2026-12-10T10:00",
+        "capacity": 14,
+        "booked": 3
+      },
+      {
+        "id": "kyiv-old-town-2",
+        "start": "2026-12-16T10:00",
+        "capacity": 18,
+        "booked": 9
+      },
+      {
+        "id": "kyiv-old-town-3",
+        "start": "2027-01-02T10:00",
+        "capacity": 12,
+        "booked": 8
+      },
+      {
+        "id": "kyiv-old-town-4",
+        "start": "2027-01-31T18:00",
+        "capacity": 14,
+        "booked": 14
+      },
+      {
+        "id": "kyiv-old-town-5",
+        "start": "2027-02-12T18:00",
+        "capacity": 16,
+        "booked": 16
+      },
+      {
+        "id": "kyiv-old-town-6",
+        "start": "2027-02-20T14:00",
+        "capacity": 20,
+        "booked": 0
+      }
+    ]
+  },
+  {
+    "id": "kyiv-andriyivskyi",
+    "title": "Андріївський узвіз і легенди Подолу",
+    "type": "walking",
+    "city": "Київ",
+    "duration": 2,
+    "price": 400,
+    "languages": [
+      "uk"
+    ],
+    "rating": 4.3,
+    "reviews": 85,
+    "guideId": "taras",
+    "image": "https://picsum.photos/seed/kyiv-andriyivskyi/800/500",
+    "shortDescription": "Спуск найвідомішою вулицею Києва з історіями про Булгакова та художників.",
+    "description": "Спуск найвідомішою вулицею Києва з історіями про Булгакова та художників. Екскурсію проводить досвідчений гід бюро «Стежки». Група невелика, тому кожен встигне поставити запитання і зробити фото.",
+    "program": [
+      "Зустріч з гідом у точці старту",
+      "Прогулянка маршрутом з зупинками біля ключових пам’яток",
+      "Історії, легенди та цікаві факти",
+      "Час для фото та запитань"
+    ],
+    "startPoint": {
+      "name": "Андріївська церква",
+      "lat": 50.459,
+      "lng": 30.518
+    },
+    "sessions": [
+      {
+        "id": "kyiv-andriyivskyi-1",
+        "start": "2026-12-10T14:00",
+        "capacity": 20,
+        "booked": 14
+      },
+      {
+        "id": "kyiv-andriyivskyi-2",
+        "start": "2026-12-15T14:00",
+        "capacity": 17,
+        "booked": 2
+      },
+      {
+        "id": "kyiv-andriyivskyi-3",
+        "start": "2027-02-12T18:00",
+        "capacity": 17,
+        "booked": 9
+      },
+      {
+        "id": "kyiv-andriyivskyi-4",
+        "start": "2027-02-15T10:00",
+        "capacity": 18,
+        "booked": 17
+      }
+    ]
+  },
+  {
+    "id": "kyiv-lypky",
+    "title": "Таємниці Липок: особняки і привиди",
+    "type": "walking",
+    "city": "Київ",
+    "duration": 2,
+    "price": 420,
+    "languages": [
+      "uk",
+      "en"
+    ],
+    "rating": 4,
+    "reviews": 219,
+    "guideId": "iryna",
+    "image": "https://picsum.photos/seed/kyiv-lypky/800/500",
+    "shortDescription": "Аристократичний район з будинками, у яких жили фабриканти та міністри.",
+    "description": "Аристократичний район з будинками, у яких жили фабриканти та міністри. Екскурсію проводить досвідчений гід бюро «Стежки». Група невелика, тому кожен встигне поставити запитання і зробити фото.",
+    "program": [
+      "Зустріч з гідом у точці старту",
+      "Прогулянка маршрутом з зупинками біля ключових пам’яток",
+      "Історії, легенди та цікаві факти",
+      "Час для фото та запитань"
+    ],
+    "startPoint": {
+      "name": "Маріїнський палац",
+      "lat": 50.448,
+      "lng": 30.537
+    },
+    "sessions": [
+      {
+        "id": "kyiv-lypky-1",
+        "start": "2026-12-22T18:00",
+        "capacity": 16,
+        "booked": 7
+      },
+      {
+        "id": "kyiv-lypky-2",
+        "start": "2027-01-28T14:00",
+        "capacity": 17,
+        "booked": 7
+      },
+      {
+        "id": "kyiv-lypky-3",
+        "start": "2027-02-05T18:00",
+        "capacity": 15,
+        "booked": 4
+      },
+      {
+        "id": "kyiv-lypky-4",
+        "start": "2027-02-21T14:00",
+        "capacity": 13,
+        "booked": 10
+      },
+      {
+        "id": "kyiv-lypky-5",
+        "start": "2027-02-22T18:00",
+        "capacity": 19,
+        "booked": 9
+      }
+    ]
+  },
+  {
+    "id": "kyiv-lavra",
+    "title": "Києво-Печерська лавра і печери",
+    "type": "museum",
+    "city": "Київ",
+    "duration": 3,
+    "price": 650,
+    "languages": [
+      "uk",
+      "en"
+    ],
+    "rating": 4.9,
+    "reviews": 221,
+    "guideId": "andrii",
+    "image": "https://picsum.photos/seed/kyiv-lavra/800/500",
+    "shortDescription": "Головна святиня країни, Ближні та Дальні печери, музей мікромініатюр.",
+    "description": "Головна святиня країни, Ближні та Дальні печери, музей мікромініатюр. Екскурсію проводить досвідчений гід бюро «Стежки». Група невелика, тому кожен встигне поставити запитання і зробити фото.",
+    "program": [
+      "Зустріч біля входу",
+      "Вхідні квитки включено у вартість",
+      "Екскурсія експозицією з гідом",
+      "Вільний час для самостійного огляду"
+    ],
+    "startPoint": {
+      "name": "Святі ворота Лаври",
+      "lat": 50.4345,
+      "lng": 30.5574
+    },
+    "sessions": [
+      {
+        "id": "kyiv-lavra-1",
+        "start": "2026-12-06T11:00",
+        "capacity": 18,
+        "booked": 2
+      },
+      {
+        "id": "kyiv-lavra-2",
+        "start": "2026-12-09T13:30",
+        "capacity": 17,
+        "booked": 10
+      },
+      {
+        "id": "kyiv-lavra-3",
+        "start": "2026-12-15T11:00",
+        "capacity": 13,
+        "booked": 12
+      },
+      {
+        "id": "kyiv-lavra-4",
+        "start": "2027-02-09T13:30",
+        "capacity": 21,
+        "booked": 8
+      },
+      {
+        "id": "kyiv-lavra-5",
+        "start": "2027-02-13T11:00",
+        "capacity": 21,
+        "booked": 18
+      }
+    ]
+  },
+  {
+    "id": "kyiv-war-museum",
+    "title": "Музей історії України у Другій світовій війні",
+    "type": "museum",
+    "city": "Київ",
+    "duration": 2,
+    "price": 380,
+    "languages": [
+      "uk",
+      "en"
+    ],
+    "rating": 4.8,
+    "reviews": 112,
+    "guideId": "maria",
+    "image": "https://picsum.photos/seed/kyiv-war-museum/800/500",
+    "shortDescription": "Експозиція, яка розповідає про долі людей, а не лише про битви.",
+    "description": "Експозиція, яка розповідає про долі людей, а не лише про битви. Екскурсію проводить досвідчений гід бюро «Стежки». Група невелика, тому кожен встигне поставити запитання і зробити фото.",
+    "program": [
+      "Зустріч біля входу",
+      "Вхідні квитки включено у вартість",
+      "Екскурсія експозицією з гідом",
+      "Вільний час для самостійного огляду"
+    ],
+    "startPoint": {
+      "name": "Монумент «Батьківщина-мати»",
+      "lat": 50.4266,
+      "lng": 30.5631
+    },
+    "sessions": [
+      {
+        "id": "kyiv-war-museum-1",
+        "start": "2026-12-07T11:00",
+        "capacity": 25,
+        "booked": 13
+      },
+      {
+        "id": "kyiv-war-museum-2",
+        "start": "2026-12-12T13:30",
+        "capacity": 22,
+        "booked": 7
+      },
+      {
+        "id": "kyiv-war-museum-3",
+        "start": "2026-12-18T11:00",
+        "capacity": 10,
+        "booked": 9
+      },
+      {
+        "id": "kyiv-war-museum-4",
+        "start": "2026-12-20T11:00",
+        "capacity": 10,
+        "booked": 7
+      },
+      {
+        "id": "kyiv-war-museum-5",
+        "start": "2027-01-10T13:30",
+        "capacity": 10,
+        "booked": 3
+      },
+      {
+        "id": "kyiv-war-museum-6",
+        "start": "2027-01-18T13:30",
+        "capacity": 19,
+        "booked": 3
+      },
+      {
+        "id": "kyiv-war-museum-7",
+        "start": "2027-02-11T11:00",
+        "capacity": 17,
+        "booked": 3
+      },
+      {
+        "id": "kyiv-war-museum-8",
+        "start": "2027-02-16T13:30",
+        "capacity": 16,
+        "booked": 0
+      }
+    ]
+  },
+  {
+    "id": "kyiv-night-lanterns",
+    "title": "Вечірній Київ з ліхтариками",
+    "type": "walking",
+    "city": "Київ",
+    "duration": 2,
+    "price": 480,
+    "languages": [
+      "uk"
+    ],
+    "rating": 4.3,
+    "reviews": 177,
+    "guideId": "dmytro",
+    "image": "https://picsum.photos/seed/kyiv-night-lanterns/800/500",
+    "shortDescription": "Містичні історії центру міста, які звучать найкраще після заходу сонця.",
+    "description": "Містичні історії центру міста, які звучать найкраще після заходу сонця. Екскурсію проводить досвідчений гід бюро «Стежки». Група невелика, тому кожен встигне поставити запитання і зробити фото.",
+    "program": [
+      "Зустріч з гідом у точці старту",
+      "Прогулянка маршрутом з зупинками біля ключових пам’яток",
+      "Історії, легенди та цікаві факти",
+      "Час для фото та запитань"
+    ],
+    "startPoint": {
+      "name": "Майдан Незалежності",
+      "lat": 50.4501,
+      "lng": 30.5234
+    },
+    "sessions": [
+      {
+        "id": "kyiv-night-lanterns-1",
+        "start": "2026-12-17T14:00",
+        "capacity": 12,
+        "booked": 4
+      },
+      {
+        "id": "kyiv-night-lanterns-2",
+        "start": "2026-12-18T14:00",
+        "capacity": 17,
+        "booked": 6
+      },
+      {
+        "id": "kyiv-night-lanterns-3",
+        "start": "2026-12-21T18:00",
+        "capacity": 18,
+        "booked": 12
+      },
+      {
+        "id": "kyiv-night-lanterns-4",
+        "start": "2026-12-31T14:00",
+        "capacity": 20,
+        "booked": 3
+      },
+      {
+        "id": "kyiv-night-lanterns-5",
+        "start": "2027-01-06T10:00",
+        "capacity": 14,
+        "booked": 14
+      },
+      {
+        "id": "kyiv-night-lanterns-6",
+        "start": "2027-01-18T18:00",
+        "capacity": 12,
+        "booked": 7
+      },
+      {
+        "id": "kyiv-night-lanterns-7",
+        "start": "2027-02-24T18:00",
+        "capacity": 13,
+        "booked": 7
+      },
+      {
+        "id": "kyiv-night-lanterns-8",
+        "start": "2027-02-28T10:00",
+        "capacity": 18,
+        "booked": 15
+      }
+    ]
+  },
+  {
+    "id": "kyiv-xmas-fair",
+    "title": "Різдвяний ярмарок на Контрактовій",
+    "type": "event",
+    "city": "Київ",
+    "duration": 1.5,
+    "price": 250,
+    "languages": [
+      "uk"
+    ],
+    "rating": 4.5,
+    "reviews": 11,
+    "guideId": "olena",
+    "image": "https://picsum.photos/seed/kyiv-xmas-fair/800/500",
+    "shortDescription": "Прогулянка ярмарком з дегустацією глінтвейну та історією свят на Подолі.",
+    "description": "Прогулянка ярмарком з дегустацією глінтвейну та історією свят на Подолі. Екскурсію проводить досвідчений гід бюро «Стежки». Група невелика, тому кожен встигне поставити запитання і зробити фото.",
+    "program": [
+      "Зустріч з організатором",
+      "Святкова програма",
+      "Розповідь про традиції та історію свята",
+      "Частування за програмою"
+    ],
+    "startPoint": {
+      "name": "Контрактова площа",
+      "lat": 50.465,
+      "lng": 30.515
+    },
+    "sessions": [
+      {
+        "id": "kyiv-xmas-fair-1",
+        "start": "2026-12-12T17:00",
+        "capacity": 58,
+        "booked": 5
+      },
+      {
+        "id": "kyiv-xmas-fair-2",
+        "start": "2027-01-09T19:00",
+        "capacity": 46,
+        "booked": 19
+      },
+      {
+        "id": "kyiv-xmas-fair-3",
+        "start": "2027-01-19T19:00",
+        "capacity": 27,
+        "booked": 27
+      },
+      {
+        "id": "kyiv-xmas-fair-4",
+        "start": "2027-02-14T17:00",
+        "capacity": 51,
+        "booked": 51
+      },
+      {
+        "id": "kyiv-xmas-fair-5",
+        "start": "2027-02-20T17:00",
+        "capacity": 32,
+        "booked": 18
+      }
+    ]
+  },
+  {
+    "id": "kyiv-new-year",
+    "title": "Новорічна прогулянка Хрещатиком",
+    "type": "event",
+    "city": "Київ",
+    "duration": 2,
+    "price": 300,
+    "languages": [
+      "uk"
+    ],
+    "rating": 4.2,
+    "reviews": 89,
+    "guideId": "taras",
+    "image": "https://picsum.photos/seed/kyiv-new-year/800/500",
+    "shortDescription": "Святкова ілюмінація головної вулиці та історія новорічних традицій.",
+    "description": "Святкова ілюмінація головної вулиці та історія новорічних традицій. Екскурсію проводить досвідчений гід бюро «Стежки». Група невелика, тому кожен встигне поставити запитання і зробити фото.",
+    "program": [
+      "Зустріч з організатором",
+      "Святкова програма",
+      "Розповідь про традиції та історію свята",
+      "Частування за програмою"
+    ],
+    "startPoint": {
+      "name": "Бессарабська площа",
+      "lat": 50.4417,
+      "lng": 30.5217
+    },
+    "sessions": [
+      {
+        "id": "kyiv-new-year-1",
+        "start": "2026-12-08T19:00",
+        "capacity": 42,
+        "booked": 2
+      },
+      {
+        "id": "kyiv-new-year-2",
+        "start": "2026-12-20T19:00",
+        "capacity": 25,
+        "booked": 13
+      },
+      {
+        "id": "kyiv-new-year-3",
+        "start": "2026-12-21T17:00",
+        "capacity": 26,
+        "booked": 26
+      },
+      {
+        "id": "kyiv-new-year-4",
+        "start": "2027-01-08T19:00",
+        "capacity": 59,
+        "booked": 19
+      },
+      {
+        "id": "kyiv-new-year-5",
+        "start": "2027-02-13T17:00",
+        "capacity": 44,
+        "booked": 44
+      }
+    ]
+  },
+  {
+    "id": "kyiv-bus-tour",
+    "title": "Оглядова автобусна екскурсія Києвом",
+    "type": "bus",
+    "city": "Київ",
+    "duration": 3,
+    "price": 550,
+    "languages": [
+      "uk",
+      "en"
+    ],
+    "rating": 4.7,
+    "reviews": 207,
+    "guideId": "iryna",
+    "image": "https://picsum.photos/seed/kyiv-bus-tour/800/500",
+    "shortDescription": "Усі головні пам’ятки за один день у теплому автобусі з гідом.",
+    "description": "Усі головні пам’ятки за один день у теплому автобусі з гідом. Екскурсію проводить досвідчений гід бюро «Стежки». Група невелика, тому кожен встигне поставити запитання і зробити фото.",
+    "program": [
+      "Збір групи та посадка в автобус",
+      "Дорожня розповідь гіда про регіон",
+      "Оглядова та пішохідна екскурсії на місці",
+      "Вільний час і обід",
+      "Повернення до точки старту"
+    ],
+    "startPoint": {
+      "name": "Михайлівська площа",
+      "lat": 50.4553,
+      "lng": 30.5225
+    },
+    "sessions": [
+      {
+        "id": "kyiv-bus-tour-1",
+        "start": "2026-12-07T07:30",
+        "capacity": 40,
+        "booked": 17
+      },
+      {
+        "id": "kyiv-bus-tour-2",
+        "start": "2026-12-10T08:00",
+        "capacity": 34,
+        "booked": 21
+      },
+      {
+        "id": "kyiv-bus-tour-3",
+        "start": "2026-12-25T08:00",
+        "capacity": 43,
+        "booked": 24
+      },
+      {
+        "id": "kyiv-bus-tour-4",
+        "start": "2027-01-08T08:00",
+        "capacity": 36,
+        "booked": 16
+      },
+      {
+        "id": "kyiv-bus-tour-5",
+        "start": "2027-01-10T07:30",
+        "capacity": 41,
+        "booked": 13
+      },
+      {
+        "id": "kyiv-bus-tour-6",
+        "start": "2027-01-23T07:30",
+        "capacity": 32,
+        "booked": 30
+      },
+      {
+        "id": "kyiv-bus-tour-7",
+        "start": "2027-02-05T07:30",
+        "capacity": 31,
+        "booked": 8
+      },
+      {
+        "id": "kyiv-bus-tour-8",
+        "start": "2027-02-09T07:30",
+        "capacity": 32,
+        "booked": 17
+      }
+    ]
+  },
+  {
+    "id": "kyiv-street-art",
+    "title": "Київський стріт-арт: мурали Лук’янівки",
+    "type": "walking",
+    "city": "Київ",
+    "duration": 2,
+    "price": 350,
+    "languages": [
+      "uk"
+    ],
+    "rating": 4.9,
+    "reviews": 124,
+    "guideId": "andrii",
+    "image": "https://picsum.photos/seed/kyiv-street-art/800/500",
+    "shortDescription": "Найкращі мурали міста та історії художників, які їх створили.",
+    "description": "Найкращі мурали міста та історії художників, які їх створили. Екскурсію проводить досвідчений гід бюро «Стежки». Група невелика, тому кожен встигне поставити запитання і зробити фото.",
+    "program": [
+      "Зустріч з гідом у точці старту",
+      "Прогулянка маршрутом з зупинками біля ключових пам’яток",
+      "Історії, легенди та цікаві факти",
+      "Час для фото та запитань"
+    ],
+    "startPoint": {
+      "name": "Лук’янівська площа",
+      "lat": 50.462,
+      "lng": 30.481
+    },
+    "sessions": [
+      {
+        "id": "kyiv-street-art-1",
+        "start": "2026-12-07T10:00",
+        "capacity": 17,
+        "booked": 15
+      },
+      {
+        "id": "kyiv-street-art-2",
+        "start": "2026-12-12T18:00",
+        "capacity": 13,
+        "booked": 1
+      },
+      {
+        "id": "kyiv-street-art-3",
+        "start": "2026-12-13T18:00",
+        "capacity": 19,
+        "booked": 19
+      },
+      {
+        "id": "kyiv-street-art-4",
+        "start": "2026-12-20T10:00",
+        "capacity": 13,
+        "booked": 6
+      },
+      {
+        "id": "kyiv-street-art-5",
+        "start": "2026-12-25T14:00",
+        "capacity": 20,
+        "booked": 14
+      },
+      {
+        "id": "kyiv-street-art-6",
+        "start": "2027-02-01T18:00",
+        "capacity": 17,
+        "booked": 0
+      },
+      {
+        "id": "kyiv-street-art-7",
+        "start": "2027-02-28T10:00",
+        "capacity": 12,
+        "booked": 5
+      }
+    ]
+  },
+  {
+    "id": "kyiv-pyrohiv",
+    "title": "Пирогів: музей просто неба",
+    "type": "museum",
+    "city": "Київ",
+    "duration": 3.5,
+    "price": 520,
+    "languages": [
+      "uk",
+      "en"
+    ],
+    "rating": 4,
+    "reviews": 160,
+    "guideId": "maria",
+    "image": "https://picsum.photos/seed/kyiv-pyrohiv/800/500",
+    "shortDescription": "Хати з усіх регіонів України, вітряки і старовинні ремесла.",
+    "description": "Хати з усіх регіонів України, вітряки і старовинні ремесла. Екскурсію проводить досвідчений гід бюро «Стежки». Група невелика, тому кожен встигне поставити запитання і зробити фото.",
+    "program": [
+      "Зустріч біля входу",
+      "Вхідні квитки включено у вартість",
+      "Екскурсія експозицією з гідом",
+      "Вільний час для самостійного огляду"
+    ],
+    "startPoint": {
+      "name": "Вхід до музею «Пирогів»",
+      "lat": 50.351,
+      "lng": 30.517
+    },
+    "sessions": [
+      {
+        "id": "kyiv-pyrohiv-1",
+        "start": "2026-12-03T11:00",
+        "capacity": 12,
+        "booked": 8
+      },
+      {
+        "id": "kyiv-pyrohiv-2",
+        "start": "2026-12-30T11:00",
+        "capacity": 10,
+        "booked": 10
+      },
+      {
+        "id": "kyiv-pyrohiv-3",
+        "start": "2027-01-03T11:00",
+        "capacity": 15,
+        "booked": 12
+      },
+      {
+        "id": "kyiv-pyrohiv-4",
+        "start": "2027-01-07T11:00",
+        "capacity": 25,
+        "booked": 25
+      },
+      {
+        "id": "kyiv-pyrohiv-5",
+        "start": "2027-01-27T13:30",
+        "capacity": 15,
+        "booked": 3
+      },
+      {
+        "id": "kyiv-pyrohiv-6",
+        "start": "2027-01-29T13:30",
+        "capacity": 13,
+        "booked": 7
+      },
+      {
+        "id": "kyiv-pyrohiv-7",
+        "start": "2027-02-22T11:00",
+        "capacity": 24,
+        "booked": 1
+      }
+    ]
+  },
+  {
+    "id": "kyiv-khanenko",
+    "title": "Музей Ханенків: Європа і Схід",
+    "type": "museum",
+    "city": "Київ",
+    "duration": 1.5,
+    "price": 300,
+    "languages": [
+      "uk"
+    ],
+    "rating": 4.7,
+    "reviews": 219,
+    "guideId": "dmytro",
+    "image": "https://picsum.photos/seed/kyiv-khanenko/800/500",
+    "shortDescription": "Колекція мистецтва родини меценатів у розкішному особняку.",
+    "description": "Колекція мистецтва родини меценатів у розкішному особняку. Екскурсію проводить досвідчений гід бюро «Стежки». Група невелика, тому кожен встигне поставити запитання і зробити фото.",
+    "program": [
+      "Зустріч біля входу",
+      "Вхідні квитки включено у вартість",
+      "Екскурсія експозицією з гідом",
+      "Вільний час для самостійного огляду"
+    ],
+    "startPoint": {
+      "name": "Вул. Терещенківська, 15",
+      "lat": 50.4417,
+      "lng": 30.512
+    },
+    "sessions": [
+      {
+        "id": "kyiv-khanenko-1",
+        "start": "2027-01-04T11:00",
+        "capacity": 19,
+        "booked": 19
+      },
+      {
+        "id": "kyiv-khanenko-2",
+        "start": "2027-01-10T13:30",
+        "capacity": 15,
+        "booked": 10
+      },
+      {
+        "id": "kyiv-khanenko-3",
+        "start": "2027-01-11T11:00",
+        "capacity": 23,
+        "booked": 20
+      },
+      {
+        "id": "kyiv-khanenko-4",
+        "start": "2027-01-30T13:30",
+        "capacity": 18,
+        "booked": 17
+      },
+      {
+        "id": "kyiv-khanenko-5",
+        "start": "2027-02-03T11:00",
+        "capacity": 17,
+        "booked": 0
+      }
+    ]
+  },
+  {
+    "id": "chernihiv-trip",
+    "title": "Чернігів: дитинець і Антонієві печери",
+    "type": "bus",
+    "city": "Чернігів",
+    "duration": 11,
+    "price": 1450,
+    "languages": [
+      "uk"
+    ],
+    "rating": 4.1,
+    "reviews": 160,
+    "guideId": "olena",
+    "image": "https://picsum.photos/seed/chernihiv-trip/800/500",
+    "shortDescription": "Одне з найдавніших міст Русі з соборами XI століття.",
+    "description": "Одне з найдавніших міст Русі з соборами XI століття. Екскурсію проводить досвідчений гід бюро «Стежки». Група невелика, тому кожен встигне поставити запитання і зробити фото.",
+    "program": [
+      "Збір групи та посадка в автобус",
+      "Дорожня розповідь гіда про регіон",
+      "Оглядова та пішохідна екскурсії на місці",
+      "Вільний час і обід",
+      "Повернення до точки старту"
+    ],
+    "startPoint": {
+      "name": "Київ, Центральний вокзал",
+      "lat": 50.4407,
+      "lng": 30.4887
+    },
+    "sessions": [
+      {
+        "id": "chernihiv-trip-1",
+        "start": "2026-12-01T08:00",
+        "capacity": 30,
+        "booked": 30
+      },
+      {
+        "id": "chernihiv-trip-2",
+        "start": "2027-01-14T08:00",
+        "capacity": 39,
+        "booked": 26
+      },
+      {
+        "id": "chernihiv-trip-3",
+        "start": "2027-01-22T07:30",
+        "capacity": 41,
+        "booked": 25
+      },
+      {
+        "id": "chernihiv-trip-4",
+        "start": "2027-01-23T08:00",
+        "capacity": 43,
+        "booked": 13
+      },
+      {
+        "id": "chernihiv-trip-5",
+        "start": "2027-02-03T07:30",
+        "capacity": 35,
+        "booked": 22
+      },
+      {
+        "id": "chernihiv-trip-6",
+        "start": "2027-02-05T07:30",
+        "capacity": 37,
+        "booked": 34
+      }
+    ]
+  },
+  {
+    "id": "baturyn-trip",
+    "title": "Батурин: гетьманська столиця",
+    "type": "bus",
+    "city": "Батурин",
+    "duration": 12,
+    "price": 1350,
+    "languages": [
+      "uk",
+      "en"
+    ],
+    "rating": 4.3,
+    "reviews": 36,
+    "guideId": "taras",
+    "image": "https://picsum.photos/seed/baturyn-trip/800/500",
+    "shortDescription": "Палац Розумовського та відновлена цитадель гетьмана Мазепи.",
+    "description": "Палац Розумовського та відновлена цитадель гетьмана Мазепи. Екскурсію проводить досвідчений гід бюро «Стежки». Група невелика, тому кожен встигне поставити запитання і зробити фото.",
+    "program": [
+      "Збір групи та посадка в автобус",
+      "Дорожня розповідь гіда про регіон",
+      "Оглядова та пішохідна екскурсії на місці",
+      "Вільний час і обід",
+      "Повернення до точки старту"
+    ],
+    "startPoint": {
+      "name": "Київ, Центральний вокзал",
+      "lat": 50.4407,
+      "lng": 30.4887
+    },
+    "sessions": [
+      {
+        "id": "baturyn-trip-1",
+        "start": "2026-12-17T07:30",
+        "capacity": 31,
+        "booked": 31
+      },
+      {
+        "id": "baturyn-trip-2",
+        "start": "2026-12-23T07:30",
+        "capacity": 43,
+        "booked": 42
+      },
+      {
+        "id": "baturyn-trip-3",
+        "start": "2026-12-26T07:30",
+        "capacity": 32,
+        "booked": 3
+      },
+      {
+        "id": "baturyn-trip-4",
+        "start": "2027-01-17T08:00",
+        "capacity": 42,
+        "booked": 26
+      },
+      {
+        "id": "baturyn-trip-5",
+        "start": "2027-01-31T07:30",
+        "capacity": 35,
+        "booked": 35
+      },
+      {
+        "id": "baturyn-trip-6",
+        "start": "2027-02-03T08:00",
+        "capacity": 44,
+        "booked": 41
+      },
+      {
+        "id": "baturyn-trip-7",
+        "start": "2027-02-18T08:00",
+        "capacity": 30,
+        "booked": 13
+      },
+      {
+        "id": "baturyn-trip-8",
+        "start": "2027-02-24T07:30",
+        "capacity": 44,
+        "booked": 23
+      }
+    ]
+  },
+  {
+    "id": "uman-trip",
+    "title": "Умань: Софіївський парк",
+    "type": "bus",
+    "city": "Умань",
+    "duration": 12,
+    "price": 1500,
+    "languages": [
+      "uk",
+      "en"
+    ],
+    "rating": 4.2,
+    "reviews": 224,
+    "guideId": "iryna",
+    "image": "https://picsum.photos/seed/uman-trip/800/500",
+    "shortDescription": "Пейзажний парк XVIII століття з гротами, водоспадами та озерами.",
+    "description": "Пейзажний парк XVIII століття з гротами, водоспадами та озерами. Екскурсію проводить досвідчений гід бюро «Стежки». Група невелика, тому кожен встигне поставити запитання і зробити фото.",
+    "program": [
+      "Збір групи та посадка в автобус",
+      "Дорожня розповідь гіда про регіон",
+      "Оглядова та пішохідна екскурсії на місці",
+      "Вільний час і обід",
+      "Повернення до точки старту"
+    ],
+    "startPoint": {
+      "name": "Київ, Центральний вокзал",
+      "lat": 50.4407,
+      "lng": 30.4887
+    },
+    "sessions": [
+      {
+        "id": "uman-trip-1",
+        "start": "2026-12-09T07:30",
+        "capacity": 41,
+        "booked": 9
+      },
+      {
+        "id": "uman-trip-2",
+        "start": "2026-12-14T08:00",
+        "capacity": 40,
+        "booked": 40
+      },
+      {
+        "id": "uman-trip-3",
+        "start": "2026-12-26T07:30",
+        "capacity": 36,
+        "booked": 0
+      },
+      {
+        "id": "uman-trip-4",
+        "start": "2027-01-01T07:30",
+        "capacity": 42,
+        "booked": 13
+      },
+      {
+        "id": "uman-trip-5",
+        "start": "2027-01-18T07:30",
+        "capacity": 40,
+        "booked": 5
+      },
+      {
+        "id": "uman-trip-6",
+        "start": "2027-02-11T07:30",
+        "capacity": 35,
+        "booked": 34
+      }
+    ]
+  },
+  {
+    "id": "kamianets-trip",
+    "title": "Кам’янець-Подільський і Хотин",
+    "type": "bus",
+    "city": "Кам’янець-Подільський",
+    "duration": 14,
+    "price": 1800,
+    "languages": [
+      "en"
+    ],
+    "rating": 4.8,
+    "reviews": 62,
+    "guideId": "andrii",
+    "image": "https://picsum.photos/seed/kamianets-trip/800/500",
+    "shortDescription": "Дві фортеці над Смотричем і Дністром за одну подорож.",
+    "description": "Дві фортеці над Смотричем і Дністром за одну подорож. Екскурсію проводить досвідчений гід бюро «Стежки». Група невелика, тому кожен встигне поставити запитання і зробити фото.",
+    "program": [
+      "Збір групи та посадка в автобус",
+      "Дорожня розповідь гіда про регіон",
+      "Оглядова та пішохідна екскурсії на місці",
+      "Вільний час і обід",
+      "Повернення до точки старту"
+    ],
+    "startPoint": {
+      "name": "Львів, Оперний театр",
+      "lat": 49.8441,
+      "lng": 24.0262
+    },
+    "sessions": [
+      {
+        "id": "kamianets-trip-1",
+        "start": "2026-12-26T08:00",
+        "capacity": 35,
+        "booked": 2
+      },
+      {
+        "id": "kamianets-trip-2",
+        "start": "2027-01-23T08:00",
+        "capacity": 34,
+        "booked": 16
+      },
+      {
+        "id": "kamianets-trip-3",
+        "start": "2027-01-31T07:30",
+        "capacity": 32,
+        "booked": 18
+      },
+      {
+        "id": "kamianets-trip-4",
+        "start": "2027-02-10T08:00",
+        "capacity": 43,
+        "booked": 20
+      }
+    ]
+  },
+  {
+    "id": "ternopil-castles",
+    "title": "Замки Тернопільщини",
+    "type": "bus",
+    "city": "Тернопільщина",
+    "duration": 12,
+    "price": 1600,
+    "languages": [
+      "uk"
+    ],
+    "rating": 4.3,
+    "reviews": 29,
+    "guideId": "maria",
+    "image": "https://picsum.photos/seed/ternopil-castles/800/500",
+    "shortDescription": "Збараж, Вишнівець і Кременець: оборонні замки та палаци.",
+    "description": "Збараж, Вишнівець і Кременець: оборонні замки та палаци. Екскурсію проводить досвідчений гід бюро «Стежки». Група невелика, тому кожен встигне поставити запитання і зробити фото.",
+    "program": [
+      "Збір групи та посадка в автобус",
+      "Дорожня розповідь гіда про регіон",
+      "Оглядова та пішохідна екскурсії на місці",
+      "Вільний час і обід",
+      "Повернення до точки старту"
+    ],
+    "startPoint": {
+      "name": "Львів, Оперний театр",
+      "lat": 49.8441,
+      "lng": 24.0262
+    },
+    "sessions": [
+      {
+        "id": "ternopil-castles-1",
+        "start": "2026-12-08T07:30",
+        "capacity": 35,
+        "booked": 35
+      },
+      {
+        "id": "ternopil-castles-2",
+        "start": "2026-12-29T08:00",
+        "capacity": 31,
+        "booked": 0
+      },
+      {
+        "id": "ternopil-castles-3",
+        "start": "2027-01-18T08:00",
+        "capacity": 36,
+        "booked": 14
+      },
+      {
+        "id": "ternopil-castles-4",
+        "start": "2027-01-21T08:00",
+        "capacity": 40,
+        "booked": 12
+      },
+      {
+        "id": "ternopil-castles-5",
+        "start": "2027-01-24T08:00",
+        "capacity": 45,
+        "booked": 5
+      },
+      {
+        "id": "ternopil-castles-6",
+        "start": "2027-01-27T07:30",
+        "capacity": 37,
+        "booked": 20
+      },
+      {
+        "id": "ternopil-castles-7",
+        "start": "2027-02-22T07:30",
+        "capacity": 35,
+        "booked": 32
+      },
+      {
+        "id": "ternopil-castles-8",
+        "start": "2027-02-25T08:00",
+        "capacity": 39,
+        "booked": 13
+      }
+    ]
+  },
+  {
+    "id": "lviv-rynok",
+    "title": "Площа Ринок і левові таємниці",
+    "type": "walking",
+    "city": "Львів",
+    "duration": 2,
+    "price": 400,
+    "languages": [
+      "uk"
+    ],
+    "rating": 4,
+    "reviews": 156,
+    "guideId": "dmytro",
+    "image": "https://picsum.photos/seed/lviv-rynok/800/500",
+    "shortDescription": "Серце Львова: кам’яниці, левові скульптури та міські легенди.",
+    "description": "Серце Львова: кам’яниці, левові скульптури та міські легенди. Екскурсію проводить досвідчений гід бюро «Стежки». Група невелика, тому кожен встигне поставити запитання і зробити фото.",
+    "program": [
+      "Зустріч з гідом у точці старту",
+      "Прогулянка маршрутом з зупинками біля ключових пам’яток",
+      "Історії, легенди та цікаві факти",
+      "Час для фото та запитань"
+    ],
+    "startPoint": {
+      "name": "Ратуша",
+      "lat": 49.8419,
+      "lng": 24.0315
+    },
+    "sessions": [
+      {
+        "id": "lviv-rynok-1",
+        "start": "2026-12-23T10:00",
+        "capacity": 15,
+        "booked": 9
+      },
+      {
+        "id": "lviv-rynok-2",
+        "start": "2027-01-22T18:00",
+        "capacity": 16,
+        "booked": 5
+      },
+      {
+        "id": "lviv-rynok-3",
+        "start": "2027-01-26T14:00",
+        "capacity": 16,
+        "booked": 11
+      },
+      {
+        "id": "lviv-rynok-4",
+        "start": "2027-02-11T14:00",
+        "capacity": 17,
+        "booked": 0
+      },
+      {
+        "id": "lviv-rynok-5",
+        "start": "2027-02-28T14:00",
+        "capacity": 18,
+        "booked": 17
+      }
+    ]
+  },
+  {
+    "id": "lviv-coffee",
+    "title": "Кавовий Львів",
+    "type": "walking",
+    "city": "Львів",
+    "duration": 2,
+    "price": 520,
+    "languages": [
+      "en"
+    ],
+    "rating": 4.5,
+    "reviews": 138,
+    "guideId": "olena",
+    "image": "https://picsum.photos/seed/lviv-coffee/800/500",
+    "shortDescription": "Історія кави у Львові з дегустацією у трьох кав’ярнях.",
+    "description": "Історія кави у Львові з дегустацією у трьох кав’ярнях. Екскурсію проводить досвідчений гід бюро «Стежки». Група невелика, тому кожен встигне поставити запитання і зробити фото.",
+    "program": [
+      "Зустріч з гідом у точці старту",
+      "Прогулянка маршрутом з зупинками біля ключових пам’яток",
+      "Історії, легенди та цікаві факти",
+      "Час для фото та запитань"
+    ],
+    "startPoint": {
+      "name": "Пам’ятник Кульчицькому",
+      "lat": 49.8394,
+      "lng": 24.0312
+    },
+    "sessions": [
+      {
+        "id": "lviv-coffee-1",
+        "start": "2027-01-16T14:00",
+        "capacity": 20,
+        "booked": 19
+      },
+      {
+        "id": "lviv-coffee-2",
+        "start": "2027-01-17T18:00",
+        "capacity": 13,
+        "booked": 2
+      },
+      {
+        "id": "lviv-coffee-3",
+        "start": "2027-01-20T14:00",
+        "capacity": 14,
+        "booked": 8
+      },
+      {
+        "id": "lviv-coffee-4",
+        "start": "2027-01-28T18:00",
+        "capacity": 12,
+        "booked": 0
+      },
+      {
+        "id": "lviv-coffee-5",
+        "start": "2027-02-12T10:00",
+        "capacity": 12,
+        "booked": 9
+      }
+    ]
+  },
+  {
+    "id": "lviv-lychakiv",
+    "title": "Личаківський цвинтар",
+    "type": "museum",
+    "city": "Львів",
+    "duration": 2,
+    "price": 300,
+    "languages": [
+      "uk"
+    ],
+    "rating": 4.7,
+    "reviews": 169,
+    "guideId": "taras",
+    "image": "https://picsum.photos/seed/lviv-lychakiv/800/500",
+    "shortDescription": "Музей-некрополь з неймовірною скульптурою та історіями видатних львів’ян.",
+    "description": "Музей-некрополь з неймовірною скульптурою та історіями видатних львів’ян. Екскурсію проводить досвідчений гід бюро «Стежки». Група невелика, тому кожен встигне поставити запитання і зробити фото.",
+    "program": [
+      "Зустріч біля входу",
+      "Вхідні квитки включено у вартість",
+      "Екскурсія експозицією з гідом",
+      "Вільний час для самостійного огляду"
+    ],
+    "startPoint": {
+      "name": "Головний вхід, вул. Мечникова",
+      "lat": 49.8327,
+      "lng": 24.0566
+    },
+    "sessions": [
+      {
+        "id": "lviv-lychakiv-1",
+        "start": "2026-12-10T11:00",
+        "capacity": 15,
+        "booked": 8
+      },
+      {
+        "id": "lviv-lychakiv-2",
+        "start": "2026-12-21T13:30",
+        "capacity": 13,
+        "booked": 7
+      },
+      {
+        "id": "lviv-lychakiv-3",
+        "start": "2026-12-29T13:30",
+        "capacity": 25,
+        "booked": 0
+      },
+      {
+        "id": "lviv-lychakiv-4",
+        "start": "2027-01-02T11:00",
+        "capacity": 17,
+        "booked": 16
+      },
+      {
+        "id": "lviv-lychakiv-5",
+        "start": "2027-01-12T13:30",
+        "capacity": 15,
+        "booked": 8
+      },
+      {
+        "id": "lviv-lychakiv-6",
+        "start": "2027-02-04T13:30",
+        "capacity": 13,
+        "booked": 4
+      },
+      {
+        "id": "lviv-lychakiv-7",
+        "start": "2027-02-20T11:00",
+        "capacity": 18,
+        "booked": 3
+      },
+      {
+        "id": "lviv-lychakiv-8",
+        "start": "2027-02-21T13:30",
+        "capacity": 19,
+        "booked": 8
+      }
+    ]
+  },
+  {
+    "id": "lviv-underground",
+    "title": "Підземний Львів",
+    "type": "walking",
+    "city": "Львів",
+    "duration": 1.5,
+    "price": 450,
+    "languages": [
+      "en"
+    ],
+    "rating": 4.3,
+    "reviews": 187,
+    "guideId": "iryna",
+    "image": "https://picsum.photos/seed/lviv-underground/800/500",
+    "shortDescription": "Підвали, крипти та підземна річка Полтва.",
+    "description": "Підвали, крипти та підземна річка Полтва. Екскурсію проводить досвідчений гід бюро «Стежки». Група невелика, тому кожен встигне поставити запитання і зробити фото.",
+    "program": [
+      "Зустріч з гідом у точці старту",
+      "Прогулянка маршрутом з зупинками біля ключових пам’яток",
+      "Історії, легенди та цікаві факти",
+      "Час для фото та запитань"
+    ],
+    "startPoint": {
+      "name": "Домініканський собор",
+      "lat": 49.8425,
+      "lng": 24.0339
+    },
+    "sessions": [
+      {
+        "id": "lviv-underground-1",
+        "start": "2026-12-14T10:00",
+        "capacity": 16,
+        "booked": 16
+      },
+      {
+        "id": "lviv-underground-2",
+        "start": "2026-12-23T18:00",
+        "capacity": 12,
+        "booked": 11
+      },
+      {
+        "id": "lviv-underground-3",
+        "start": "2027-01-02T10:00",
+        "capacity": 18,
+        "booked": 16
+      },
+      {
+        "id": "lviv-underground-4",
+        "start": "2027-01-03T14:00",
+        "capacity": 19,
+        "booked": 8
+      },
+      {
+        "id": "lviv-underground-5",
+        "start": "2027-02-10T18:00",
+        "capacity": 20,
+        "booked": 11
+      },
+      {
+        "id": "lviv-underground-6",
+        "start": "2027-02-13T10:00",
+        "capacity": 15,
+        "booked": 15
+      },
+      {
+        "id": "lviv-underground-7",
+        "start": "2027-02-19T18:00",
+        "capacity": 17,
+        "booked": 17
+      },
+      {
+        "id": "lviv-underground-8",
+        "start": "2027-02-26T18:00",
+        "capacity": 14,
+        "booked": 4
+      }
+    ]
+  },
+  {
+    "id": "lviv-high-castle",
+    "title": "Високий замок на світанку",
+    "type": "walking",
+    "city": "Львів",
+    "duration": 1.5,
+    "price": 350,
+    "languages": [
+      "uk",
+      "pl"
+    ],
+    "rating": 4.4,
+    "reviews": 108,
+    "guideId": "andrii",
+    "image": "https://picsum.photos/seed/lviv-high-castle/800/500",
+    "shortDescription": "Підйом на найвищу точку міста до сходу сонця.",
+    "description": "Підйом на найвищу точку міста до сходу сонця. Екскурсію проводить досвідчений гід бюро «Стежки». Група невелика, тому кожен встигне поставити запитання і зробити фото.",
+    "program": [
+      "Зустріч з гідом у точці старту",
+      "Прогулянка маршрутом з зупинками біля ключових пам’яток",
+      "Історії, легенди та цікаві факти",
+      "Час для фото та запитань"
+    ],
+    "startPoint": {
+      "name": "Вул. Замкова",
+      "lat": 49.848,
+      "lng": 24.039
+    },
+    "sessions": [
+      {
+        "id": "lviv-high-castle-1",
+        "start": "2026-12-11T14:00",
+        "capacity": 18,
+        "booked": 12
+      },
+      {
+        "id": "lviv-high-castle-2",
+        "start": "2026-12-12T10:00",
+        "capacity": 20,
+        "booked": 6
+      },
+      {
+        "id": "lviv-high-castle-3",
+        "start": "2026-12-22T14:00",
+        "capacity": 19,
+        "booked": 1
+      },
+      {
+        "id": "lviv-high-castle-4",
+        "start": "2026-12-31T18:00",
+        "capacity": 15,
+        "booked": 13
+      },
+      {
+        "id": "lviv-high-castle-5",
+        "start": "2027-02-23T10:00",
+        "capacity": 18,
+        "booked": 15
+      }
+    ]
+  },
+  {
+    "id": "lviv-chocolate",
+    "title": "Шоколадний фестиваль у Львові",
+    "type": "event",
+    "city": "Львів",
+    "duration": 2,
+    "price": 380,
+    "languages": [
+      "uk",
+      "pl"
+    ],
+    "rating": 4.2,
+    "reviews": 170,
+    "guideId": "maria",
+    "image": "https://picsum.photos/seed/lviv-chocolate/800/500",
+    "shortDescription": "Майстер-класи від шоколатьє та дегустація.",
+    "description": "Майстер-класи від шоколатьє та дегустація. Екскурсію проводить досвідчений гід бюро «Стежки». Група невелика, тому кожен встигне поставити запитання і зробити фото.",
+    "program": [
+      "Зустріч з організатором",
+      "Святкова програма",
+      "Розповідь про традиції та історію свята",
+      "Частування за програмою"
+    ],
+    "startPoint": {
+      "name": "Площа Ринок",
+      "lat": 49.8419,
+      "lng": 24.0315
+    },
+    "sessions": [
+      {
+        "id": "lviv-chocolate-1",
+        "start": "2026-12-08T19:00",
+        "capacity": 28,
+        "booked": 15
+      },
+      {
+        "id": "lviv-chocolate-2",
+        "start": "2026-12-24T17:00",
+        "capacity": 34,
+        "booked": 18
+      },
+      {
+        "id": "lviv-chocolate-3",
+        "start": "2026-12-26T17:00",
+        "capacity": 55,
+        "booked": 12
+      },
+      {
+        "id": "lviv-chocolate-4",
+        "start": "2027-01-11T17:00",
+        "capacity": 48,
+        "booked": 48
+      },
+      {
+        "id": "lviv-chocolate-5",
+        "start": "2027-01-18T19:00",
+        "capacity": 47,
+        "booked": 45
+      },
+      {
+        "id": "lviv-chocolate-6",
+        "start": "2027-02-01T19:00",
+        "capacity": 43,
+        "booked": 20
+      },
+      {
+        "id": "lviv-chocolate-7",
+        "start": "2027-02-14T19:00",
+        "capacity": 40,
+        "booked": 38
+      }
+    ]
+  },
+  {
+    "id": "lviv-vertep",
+    "title": "Різдвяний вертеп у Львові",
+    "type": "event",
+    "city": "Львів",
+    "duration": 2,
+    "price": 280,
+    "languages": [
+      "uk",
+      "en"
+    ],
+    "rating": 4.1,
+    "reviews": 50,
+    "guideId": "dmytro",
+    "image": "https://picsum.photos/seed/lviv-vertep/800/500",
+    "shortDescription": "Колядки, вертепна вистава та святкова прогулянка центром.",
+    "description": "Колядки, вертепна вистава та святкова прогулянка центром. Екскурсію проводить досвідчений гід бюро «Стежки». Група невелика, тому кожен встигне поставити запитання і зробити фото.",
+    "program": [
+      "Зустріч з організатором",
+      "Святкова програма",
+      "Розповідь про традиції та історію свята",
+      "Частування за програмою"
+    ],
+    "startPoint": {
+      "name": "Площа Ринок",
+      "lat": 49.8419,
+      "lng": 24.0315
+    },
+    "sessions": [
+      {
+        "id": "lviv-vertep-1",
+        "start": "2026-12-16T17:00",
+        "capacity": 39,
+        "booked": 8
+      },
+      {
+        "id": "lviv-vertep-2",
+        "start": "2027-01-10T17:00",
+        "capacity": 54,
+        "booked": 53
+      },
+      {
+        "id": "lviv-vertep-3",
+        "start": "2027-01-13T19:00",
+        "capacity": 42,
+        "booked": 22
+      },
+      {
+        "id": "lviv-vertep-4",
+        "start": "2027-01-27T19:00",
+        "capacity": 27,
+        "booked": 0
+      }
+    ]
+  },
+  {
+    "id": "golden-horseshoe",
+    "title": "Золота підкова Львівщини",
+    "type": "bus",
+    "city": "Львівщина",
+    "duration": 10,
+    "price": 1300,
+    "languages": [
+      "uk",
+      "en"
+    ],
+    "rating": 4,
+    "reviews": 187,
+    "guideId": "olena",
+    "image": "https://picsum.photos/seed/golden-horseshoe/800/500",
+    "shortDescription": "Олеський, Підгорецький і Золочівський замки за один день.",
+    "description": "Олеський, Підгорецький і Золочівський замки за один день. Екскурсію проводить досвідчений гід бюро «Стежки». Група невелика, тому кожен встигне поставити запитання і зробити фото.",
+    "program": [
+      "Збір групи та посадка в автобус",
+      "Дорожня розповідь гіда про регіон",
+      "Оглядова та пішохідна екскурсії на місці",
+      "Вільний час і обід",
+      "Повернення до точки старту"
+    ],
+    "startPoint": {
+      "name": "Львів, Оперний театр",
+      "lat": 49.8441,
+      "lng": 24.0262
+    },
+    "sessions": [
+      {
+        "id": "golden-horseshoe-1",
+        "start": "2026-12-24T07:30",
+        "capacity": 40,
+        "booked": 22
+      },
+      {
+        "id": "golden-horseshoe-2",
+        "start": "2026-12-25T07:30",
+        "capacity": 40,
+        "booked": 39
+      },
+      {
+        "id": "golden-horseshoe-3",
+        "start": "2026-12-30T08:00",
+        "capacity": 38,
+        "booked": 9
+      },
+      {
+        "id": "golden-horseshoe-4",
+        "start": "2027-01-03T07:30",
+        "capacity": 40,
+        "booked": 24
+      },
+      {
+        "id": "golden-horseshoe-5",
+        "start": "2027-01-08T08:00",
+        "capacity": 32,
+        "booked": 30
+      },
+      {
+        "id": "golden-horseshoe-6",
+        "start": "2027-02-14T07:30",
+        "capacity": 43,
+        "booked": 22
+      }
+    ]
+  },
+  {
+    "id": "odesa-center",
+    "title": "Одеса: Потьомкінські сходи і Приморський бульвар",
+    "type": "walking",
+    "city": "Одеса",
+    "duration": 2,
+    "price": 420,
+    "languages": [
+      "uk"
+    ],
+    "rating": 5,
+    "reviews": 77,
+    "guideId": "taras",
+    "image": "https://picsum.photos/seed/odesa-center/800/500",
+    "shortDescription": "Класична Одеса з морськими видами та історією порту.",
+    "description": "Класична Одеса з морськими видами та історією порту. Екскурсію проводить досвідчений гід бюро «Стежки». Група невелика, тому кожен встигне поставити запитання і зробити фото.",
+    "program": [
+      "Зустріч з гідом у точці старту",
+      "Прогулянка маршрутом з зупинками біля ключових пам’яток",
+      "Історії, легенди та цікаві факти",
+      "Час для фото та запитань"
+    ],
+    "startPoint": {
+      "name": "Дюк де Рішельє",
+      "lat": 46.4889,
+      "lng": 30.7414
+    },
+    "sessions": [
+      {
+        "id": "odesa-center-1",
+        "start": "2026-12-15T18:00",
+        "capacity": 19,
+        "booked": 19
+      },
+      {
+        "id": "odesa-center-2",
+        "start": "2026-12-21T10:00",
+        "capacity": 17,
+        "booked": 17
+      },
+      {
+        "id": "odesa-center-3",
+        "start": "2027-01-10T14:00",
+        "capacity": 20,
+        "booked": 2
+      },
+      {
+        "id": "odesa-center-4",
+        "start": "2027-01-16T14:00",
+        "capacity": 20,
+        "booked": 6
+      },
+      {
+        "id": "odesa-center-5",
+        "start": "2027-02-03T18:00",
+        "capacity": 14,
+        "booked": 7
+      },
+      {
+        "id": "odesa-center-6",
+        "start": "2027-02-20T18:00",
+        "capacity": 17,
+        "booked": 8
+      },
+      {
+        "id": "odesa-center-7",
+        "start": "2027-02-25T18:00",
+        "capacity": 12,
+        "booked": 1
+      },
+      {
+        "id": "odesa-center-8",
+        "start": "2027-02-28T18:00",
+        "capacity": 17,
+        "booked": 2
+      }
+    ]
+  },
+  {
+    "id": "odesa-catacombs",
+    "title": "Одеські катакомби",
+    "type": "museum",
+    "city": "Одеса",
+    "duration": 2.5,
+    "price": 550,
+    "languages": [
+      "uk",
+      "en"
+    ],
+    "rating": 4.7,
+    "reviews": 138,
+    "guideId": "iryna",
+    "image": "https://picsum.photos/seed/odesa-catacombs/800/500",
+    "shortDescription": "Підземні лабіринти, де ховались контрабандисти та партизани.",
+    "description": "Підземні лабіринти, де ховались контрабандисти та партизани. Екскурсію проводить досвідчений гід бюро «Стежки». Група невелика, тому кожен встигне поставити запитання і зробити фото.",
+    "program": [
+      "Зустріч біля входу",
+      "Вхідні квитки включено у вартість",
+      "Екскурсія експозицією з гідом",
+      "Вільний час для самостійного огляду"
+    ],
+    "startPoint": {
+      "name": "Нерубайське, музей",
+      "lat": 46.542,
+      "lng": 30.698
+    },
+    "sessions": [
+      {
+        "id": "odesa-catacombs-1",
+        "start": "2026-12-10T11:00",
+        "capacity": 24,
+        "booked": 3
+      },
+      {
+        "id": "odesa-catacombs-2",
+        "start": "2026-12-29T13:30",
+        "capacity": 22,
+        "booked": 2
+      },
+      {
+        "id": "odesa-catacombs-3",
+        "start": "2027-01-12T13:30",
+        "capacity": 12,
+        "booked": 0
+      },
+      {
+        "id": "odesa-catacombs-4",
+        "start": "2027-02-07T13:30",
+        "capacity": 10,
+        "booked": 9
+      }
+    ]
+  },
+  {
+    "id": "odesa-yards",
+    "title": "Одеські дворики і гумор",
+    "type": "walking",
+    "city": "Одеса",
+    "duration": 2,
+    "price": 380,
+    "languages": [
+      "uk",
+      "pl"
+    ],
+    "rating": 4.5,
+    "reviews": 8,
+    "guideId": "andrii",
+    "image": "https://picsum.photos/seed/odesa-yards/800/500",
+    "shortDescription": "Колоритні дворики, анекдоти та історії про справжніх одеситів.",
+    "description": "Колоритні дворики, анекдоти та історії про справжніх одеситів. Екскурсію проводить досвідчений гід бюро «Стежки». Група невелика, тому кожен встигне поставити запитання і зробити фото.",
+    "program": [
+      "Зустріч з гідом у точці старту",
+      "Прогулянка маршрутом з зупинками біля ключових пам’яток",
+      "Історії, легенди та цікаві факти",
+      "Час для фото та запитань"
+    ],
+    "startPoint": {
+      "name": "Вул. Дерибасівська",
+      "lat": 46.4847,
+      "lng": 30.7383
+    },
+    "sessions": [
+      {
+        "id": "odesa-yards-1",
+        "start": "2026-12-14T10:00",
+        "capacity": 12,
+        "booked": 10
+      },
+      {
+        "id": "odesa-yards-2",
+        "start": "2026-12-31T18:00",
+        "capacity": 19,
+        "booked": 5
+      },
+      {
+        "id": "odesa-yards-3",
+        "start": "2027-01-10T18:00",
+        "capacity": 17,
+        "booked": 7
+      },
+      {
+        "id": "odesa-yards-4",
+        "start": "2027-01-18T18:00",
+        "capacity": 13,
+        "booked": 11
+      },
+      {
+        "id": "odesa-yards-5",
+        "start": "2027-02-11T10:00",
+        "capacity": 19,
+        "booked": 17
+      },
+      {
+        "id": "odesa-yards-6",
+        "start": "2027-02-25T18:00",
+        "capacity": 15,
+        "booked": 5
+      }
+    ]
+  },
+  {
+    "id": "odesa-jazz",
+    "title": "Вечір джазу на Дерибасівській",
+    "type": "event",
+    "city": "Одеса",
+    "duration": 3,
+    "price": 600,
+    "languages": [
+      "uk"
+    ],
+    "rating": 4.4,
+    "reviews": 37,
+    "guideId": "maria",
+    "image": "https://picsum.photos/seed/odesa-jazz/800/500",
+    "shortDescription": "Прогулянка і концерт джазу в одному з найстаріших клубів міста.",
+    "description": "Прогулянка і концерт джазу в одному з найстаріших клубів міста. Екскурсію проводить досвідчений гід бюро «Стежки». Група невелика, тому кожен встигне поставити запитання і зробити фото.",
+    "program": [
+      "Зустріч з організатором",
+      "Святкова програма",
+      "Розповідь про традиції та історію свята",
+      "Частування за програмою"
+    ],
+    "startPoint": {
+      "name": "Міський сад",
+      "lat": 46.4848,
+      "lng": 30.7393
+    },
+    "sessions": [
+      {
+        "id": "odesa-jazz-1",
+        "start": "2026-12-05T19:00",
+        "capacity": 39,
+        "booked": 25
+      },
+      {
+        "id": "odesa-jazz-2",
+        "start": "2027-01-10T17:00",
+        "capacity": 46,
+        "booked": 43
+      },
+      {
+        "id": "odesa-jazz-3",
+        "start": "2027-01-20T19:00",
+        "capacity": 36,
+        "booked": 22
+      },
+      {
+        "id": "odesa-jazz-4",
+        "start": "2027-01-23T19:00",
+        "capacity": 40,
+        "booked": 2
+      },
+      {
+        "id": "odesa-jazz-5",
+        "start": "2027-01-31T19:00",
+        "capacity": 25,
+        "booked": 12
+      },
+      {
+        "id": "odesa-jazz-6",
+        "start": "2027-02-17T17:00",
+        "capacity": 37,
+        "booked": 5
+      }
+    ]
+  },
+  {
+    "id": "chernivtsi-university",
+    "title": "Чернівецький університет — резиденція митрополитів",
+    "type": "museum",
+    "city": "Чернівці",
+    "duration": 1.5,
+    "price": 300,
+    "languages": [
+      "uk"
+    ],
+    "rating": 4.4,
+    "reviews": 87,
+    "guideId": "dmytro",
+    "image": "https://picsum.photos/seed/chernivtsi-university/800/500",
+    "shortDescription": "Пам’ятка ЮНЕСКО з неймовірною архітектурою та Мармуровою залою.",
+    "description": "Пам’ятка ЮНЕСКО з неймовірною архітектурою та Мармуровою залою. Екскурсію проводить досвідчений гід бюро «Стежки». Група невелика, тому кожен встигне поставити запитання і зробити фото.",
+    "program": [
+      "Зустріч біля входу",
+      "Вхідні квитки включено у вартість",
+      "Екскурсія експозицією з гідом",
+      "Вільний час для самостійного огляду"
+    ],
+    "startPoint": {
+      "name": "Вул. Коцюбинського, 2",
+      "lat": 48.2967,
+      "lng": 25.9244
+    },
+    "sessions": [
+      {
+        "id": "chernivtsi-university-1",
+        "start": "2026-12-25T13:30",
+        "capacity": 14,
+        "booked": 7
+      },
+      {
+        "id": "chernivtsi-university-2",
+        "start": "2026-12-28T11:00",
+        "capacity": 10,
+        "booked": 1
+      },
+      {
+        "id": "chernivtsi-university-3",
+        "start": "2027-01-13T13:30",
+        "capacity": 23,
+        "booked": 4
+      },
+      {
+        "id": "chernivtsi-university-4",
+        "start": "2027-02-24T13:30",
+        "capacity": 23,
+        "booked": 9
+      }
+    ]
+  },
+  {
+    "id": "chernivtsi-center",
+    "title": "Маленький Відень: центр Чернівців",
+    "type": "walking",
+    "city": "Чернівці",
+    "duration": 2,
+    "price": 350,
+    "languages": [
+      "uk",
+      "en"
+    ],
+    "rating": 4.3,
+    "reviews": 105,
+    "guideId": "olena",
+    "image": "https://picsum.photos/seed/chernivtsi-center/800/500",
+    "shortDescription": "Австрійська архітектура, театр і Кобилянська вулиця.",
+    "description": "Австрійська архітектура, театр і Кобилянська вулиця. Екскурсію проводить досвідчений гід бюро «Стежки». Група невелика, тому кожен встигне поставити запитання і зробити фото.",
+    "program": [
+      "Зустріч з гідом у точці старту",
+      "Прогулянка маршрутом з зупинками біля ключових пам’яток",
+      "Історії, легенди та цікаві факти",
+      "Час для фото та запитань"
+    ],
+    "startPoint": {
+      "name": "Центральна площа",
+      "lat": 48.2915,
+      "lng": 25.9358
+    },
+    "sessions": [
+      {
+        "id": "chernivtsi-center-1",
+        "start": "2026-12-11T18:00",
+        "capacity": 18,
+        "booked": 16
+      },
+      {
+        "id": "chernivtsi-center-2",
+        "start": "2026-12-14T14:00",
+        "capacity": 12,
+        "booked": 0
+      },
+      {
+        "id": "chernivtsi-center-3",
+        "start": "2026-12-21T10:00",
+        "capacity": 13,
+        "booked": 2
+      },
+      {
+        "id": "chernivtsi-center-4",
+        "start": "2027-01-08T10:00",
+        "capacity": 14,
+        "booked": 7
+      },
+      {
+        "id": "chernivtsi-center-5",
+        "start": "2027-01-11T10:00",
+        "capacity": 19,
+        "booked": 6
+      },
+      {
+        "id": "chernivtsi-center-6",
+        "start": "2027-01-30T14:00",
+        "capacity": 19,
+        "booked": 9
+      },
+      {
+        "id": "chernivtsi-center-7",
+        "start": "2027-02-14T18:00",
+        "capacity": 14,
+        "booked": 1
+      },
+      {
+        "id": "chernivtsi-center-8",
+        "start": "2027-02-23T18:00",
+        "capacity": 19,
+        "booked": 12
+      }
+    ]
+  },
+  {
+    "id": "kamianets-fortress",
+    "title": "Кам’янецька фортеця",
+    "type": "walking",
+    "city": "Кам’янець-Подільський",
+    "duration": 2,
+    "price": 400,
+    "languages": [
+      "uk"
+    ],
+    "rating": 4.7,
+    "reviews": 182,
+    "guideId": "taras",
+    "image": "https://picsum.photos/seed/kamianets-fortress/800/500",
+    "shortDescription": "Фортеця на скелі в каньйоні річки Смотрич.",
+    "description": "Фортеця на скелі в каньйоні річки Смотрич. Екскурсію проводить досвідчений гід бюро «Стежки». Група невелика, тому кожен встигне поставити запитання і зробити фото.",
+    "program": [
+      "Зустріч з гідом у точці старту",
+      "Прогулянка маршрутом з зупинками біля ключових пам’яток",
+      "Історії, легенди та цікаві факти",
+      "Час для фото та запитань"
+    ],
+    "startPoint": {
+      "name": "Замковий міст",
+      "lat": 48.6735,
+      "lng": 26.5631
+    },
+    "sessions": [
+      {
+        "id": "kamianets-fortress-1",
+        "start": "2027-01-04T14:00",
+        "capacity": 17,
+        "booked": 2
+      },
+      {
+        "id": "kamianets-fortress-2",
+        "start": "2027-01-14T10:00",
+        "capacity": 17,
+        "booked": 16
+      },
+      {
+        "id": "kamianets-fortress-3",
+        "start": "2027-01-23T10:00",
+        "capacity": 19,
+        "booked": 17
+      },
+      {
+        "id": "kamianets-fortress-4",
+        "start": "2027-02-01T10:00",
+        "capacity": 13,
+        "booked": 1
+      },
+      {
+        "id": "kamianets-fortress-5",
+        "start": "2027-02-21T10:00",
+        "capacity": 20,
+        "booked": 6
+      },
+      {
+        "id": "kamianets-fortress-6",
+        "start": "2027-02-27T14:00",
+        "capacity": 20,
+        "booked": 0
+      }
+    ]
+  },
+  {
+    "id": "carpathians-shypit",
+    "title": "Водоспад Шипіт і полонина Боржава",
+    "type": "bus",
+    "city": "Закарпаття",
+    "duration": 13,
+    "price": 1700,
+    "languages": [
+      "uk"
+    ],
+    "rating": 4.7,
+    "reviews": 159,
+    "guideId": "iryna",
+    "image": "https://picsum.photos/seed/carpathians-shypit/800/500",
+    "shortDescription": "Найкрасивіший водоспад Закарпаття та підйом на полонину.",
+    "description": "Найкрасивіший водоспад Закарпаття та підйом на полонину. Екскурсію проводить досвідчений гід бюро «Стежки». Група невелика, тому кожен встигне поставити запитання і зробити фото.",
+    "program": [
+      "Збір групи та посадка в автобус",
+      "Дорожня розповідь гіда про регіон",
+      "Оглядова та пішохідна екскурсії на місці",
+      "Вільний час і обід",
+      "Повернення до точки старту"
+    ],
+    "startPoint": {
+      "name": "Львів, Оперний театр",
+      "lat": 49.8441,
+      "lng": 24.0262
+    },
+    "sessions": [
+      {
+        "id": "carpathians-shypit-1",
+        "start": "2026-12-06T07:30",
+        "capacity": 40,
+        "booked": 10
+      },
+      {
+        "id": "carpathians-shypit-2",
+        "start": "2026-12-08T08:00",
+        "capacity": 37,
+        "booked": 37
+      },
+      {
+        "id": "carpathians-shypit-3",
+        "start": "2027-01-01T07:30",
+        "capacity": 41,
+        "booked": 7
+      },
+      {
+        "id": "carpathians-shypit-4",
+        "start": "2027-01-17T07:30",
+        "capacity": 30,
+        "booked": 16
+      }
+    ]
+  },
+  {
+    "id": "yaremche-probiy",
+    "title": "Яремче і водоспад Пробій",
+    "type": "walking",
+    "city": "Яремче",
+    "duration": 3,
+    "price": 450,
+    "languages": [
+      "uk",
+      "en"
+    ],
+    "rating": 4.4,
+    "reviews": 140,
+    "guideId": "andrii",
+    "image": "https://picsum.photos/seed/yaremche-probiy/800/500",
+    "shortDescription": "Гірське містечко, сувенірний ринок і водоспад на Пруті.",
+    "description": "Гірське містечко, сувенірний ринок і водоспад на Пруті. Екскурсію проводить досвідчений гід бюро «Стежки». Група невелика, тому кожен встигне поставити запитання і зробити фото.",
+    "program": [
+      "Зустріч з гідом у точці старту",
+      "Прогулянка маршрутом з зупинками біля ключових пам’яток",
+      "Історії, легенди та цікаві факти",
+      "Час для фото та запитань"
+    ],
+    "startPoint": {
+      "name": "Водоспад Пробій",
+      "lat": 48.4558,
+      "lng": 24.5592
+    },
+    "sessions": [
+      {
+        "id": "yaremche-probiy-1",
+        "start": "2026-12-08T10:00",
+        "capacity": 17,
+        "booked": 15
+      },
+      {
+        "id": "yaremche-probiy-2",
+        "start": "2026-12-18T18:00",
+        "capacity": 17,
+        "booked": 16
+      },
+      {
+        "id": "yaremche-probiy-3",
+        "start": "2027-01-03T18:00",
+        "capacity": 19,
+        "booked": 1
+      },
+      {
+        "id": "yaremche-probiy-4",
+        "start": "2027-01-31T14:00",
+        "capacity": 17,
+        "booked": 16
+      },
+      {
+        "id": "yaremche-probiy-5",
+        "start": "2027-02-11T10:00",
+        "capacity": 20,
+        "booked": 4
+      },
+      {
+        "id": "yaremche-probiy-6",
+        "start": "2027-02-19T14:00",
+        "capacity": 19,
+        "booked": 18
+      },
+      {
+        "id": "yaremche-probiy-7",
+        "start": "2027-02-25T18:00",
+        "capacity": 12,
+        "booked": 3
+      }
+    ]
+  },
+  {
+    "id": "malanka",
+    "title": "Маланка у Вашківцях",
+    "type": "event",
+    "city": "Вашківці",
+    "duration": 4,
+    "price": 700,
+    "languages": [
+      "uk"
+    ],
+    "rating": 5,
+    "reviews": 71,
+    "guideId": "maria",
+    "image": "https://picsum.photos/seed/malanka/800/500",
+    "shortDescription": "Найяскравіше новорічне свято Буковини з перевдяганнями.",
+    "description": "Найяскравіше новорічне свято Буковини з перевдяганнями. Екскурсію проводить досвідчений гід бюро «Стежки». Група невелика, тому кожен встигне поставити запитання і зробити фото.",
+    "program": [
+      "Зустріч з організатором",
+      "Святкова програма",
+      "Розповідь про традиції та історію свята",
+      "Частування за програмою"
+    ],
+    "startPoint": {
+      "name": "Центральна площа Вашківців",
+      "lat": 48.3859,
+      "lng": 25.5129
+    },
+    "sessions": [
+      {
+        "id": "malanka-1",
+        "start": "2026-12-02T17:00",
+        "capacity": 35,
+        "booked": 3
+      },
+      {
+        "id": "malanka-2",
+        "start": "2026-12-05T17:00",
+        "capacity": 38,
+        "booked": 37
+      },
+      {
+        "id": "malanka-3",
+        "start": "2026-12-19T17:00",
+        "capacity": 50,
+        "booked": 18
+      },
+      {
+        "id": "malanka-4",
+        "start": "2026-12-24T17:00",
+        "capacity": 25,
+        "booked": 22
+      },
+      {
+        "id": "malanka-5",
+        "start": "2026-12-29T19:00",
+        "capacity": 33,
+        "booked": 3
+      },
+      {
+        "id": "malanka-6",
+        "start": "2027-01-18T17:00",
+        "capacity": 39,
+        "booked": 27
+      },
+      {
+        "id": "malanka-7",
+        "start": "2027-01-26T19:00",
+        "capacity": 25,
+        "booked": 25
+      },
+      {
+        "id": "malanka-8",
+        "start": "2027-02-07T17:00",
+        "capacity": 42,
+        "booked": 22
+      }
+    ]
+  },
+  {
+    "id": "uzhhorod-castle",
+    "title": "Ужгород: замок і набережна",
+    "type": "walking",
+    "city": "Ужгород",
+    "duration": 2,
+    "price": 350,
+    "languages": [
+      "uk"
+    ],
+    "rating": 4.8,
+    "reviews": 91,
+    "guideId": "dmytro",
+    "image": "https://picsum.photos/seed/uzhhorod-castle/800/500",
+    "shortDescription": "Найдовша липова алея Європи та замок над Ужем.",
+    "description": "Найдовша липова алея Європи та замок над Ужем. Екскурсію проводить досвідчений гід бюро «Стежки». Група невелика, тому кожен встигне поставити запитання і зробити фото.",
+    "program": [
+      "Зустріч з гідом у точці старту",
+      "Прогулянка маршрутом з зупинками біля ключових пам’яток",
+      "Історії, легенди та цікаві факти",
+      "Час для фото та запитань"
+    ],
+    "startPoint": {
+      "name": "Ужгородський замок",
+      "lat": 48.6236,
+      "lng": 22.3005
+    },
+    "sessions": [
+      {
+        "id": "uzhhorod-castle-1",
+        "start": "2026-12-16T10:00",
+        "capacity": 20,
+        "booked": 20
+      },
+      {
+        "id": "uzhhorod-castle-2",
+        "start": "2026-12-26T10:00",
+        "capacity": 13,
+        "booked": 13
+      },
+      {
+        "id": "uzhhorod-castle-3",
+        "start": "2027-01-05T18:00",
+        "capacity": 18,
+        "booked": 0
+      },
+      {
+        "id": "uzhhorod-castle-4",
+        "start": "2027-01-13T14:00",
+        "capacity": 20,
+        "booked": 18
+      },
+      {
+        "id": "uzhhorod-castle-5",
+        "start": "2027-01-23T14:00",
+        "capacity": 16,
+        "booked": 11
+      }
+    ]
+  },
+  {
+    "id": "mukachevo-wine",
+    "title": "Фестиваль «Червене вино» у Мукачеві",
+    "type": "event",
+    "city": "Мукачево",
+    "duration": 3,
+    "price": 650,
+    "languages": [
+      "uk"
+    ],
+    "rating": 4,
+    "reviews": 94,
+    "guideId": "olena",
+    "image": "https://picsum.photos/seed/mukachevo-wine/800/500",
+    "shortDescription": "Дегустація закарпатських вин та прогулянка до замку Паланок.",
+    "description": "Дегустація закарпатських вин та прогулянка до замку Паланок. Екскурсію проводить досвідчений гід бюро «Стежки». Група невелика, тому кожен встигне поставити запитання і зробити фото.",
+    "program": [
+      "Зустріч з організатором",
+      "Святкова програма",
+      "Розповідь про традиції та історію свята",
+      "Частування за програмою"
+    ],
+    "startPoint": {
+      "name": "Площа Миру",
+      "lat": 48.439,
+      "lng": 22.717
+    },
+    "sessions": [
+      {
+        "id": "mukachevo-wine-1",
+        "start": "2026-12-23T17:00",
+        "capacity": 44,
+        "booked": 23
+      },
+      {
+        "id": "mukachevo-wine-2",
+        "start": "2027-01-21T19:00",
+        "capacity": 39,
+        "booked": 22
+      },
+      {
+        "id": "mukachevo-wine-3",
+        "start": "2027-02-12T19:00",
+        "capacity": 57,
+        "booked": 55
+      },
+      {
+        "id": "mukachevo-wine-4",
+        "start": "2027-02-26T17:00",
+        "capacity": 49,
+        "booked": 48
+      }
+    ]
+  },
+  {
+    "id": "chernihiv-val",
+    "title": "Чернігів: Вал і Спаський собор",
+    "type": "walking",
+    "city": "Чернігів",
+    "duration": 2,
+    "price": 320,
+    "languages": [
+      "uk",
+      "en"
+    ],
+    "rating": 4.4,
+    "reviews": 234,
+    "guideId": "taras",
+    "image": "https://picsum.photos/seed/chernihiv-val/800/500",
+    "shortDescription": "Пішохідний маршрут дитинцем з найстарішим храмом України.",
+    "description": "Пішохідний маршрут дитинцем з найстарішим храмом України. Екскурсію проводить досвідчений гід бюро «Стежки». Група невелика, тому кожен встигне поставити запитання і зробити фото.",
+    "program": [
+      "Зустріч з гідом у точці старту",
+      "Прогулянка маршрутом з зупинками біля ключових пам’яток",
+      "Історії, легенди та цікаві факти",
+      "Час для фото та запитань"
+    ],
+    "startPoint": {
+      "name": "Красна площа",
+      "lat": 51.493,
+      "lng": 31.308
+    },
+    "sessions": [
+      {
+        "id": "chernihiv-val-1",
+        "start": "2026-12-07T10:00",
+        "capacity": 12,
+        "booked": 1
+      },
+      {
+        "id": "chernihiv-val-2",
+        "start": "2026-12-12T18:00",
+        "capacity": 15,
+        "booked": 4
+      },
+      {
+        "id": "chernihiv-val-3",
+        "start": "2026-12-16T10:00",
+        "capacity": 13,
+        "booked": 12
+      },
+      {
+        "id": "chernihiv-val-4",
+        "start": "2027-01-13T14:00",
+        "capacity": 17,
+        "booked": 11
+      },
+      {
+        "id": "chernihiv-val-5",
+        "start": "2027-01-19T14:00",
+        "capacity": 14,
+        "booked": 11
+      },
+      {
+        "id": "chernihiv-val-6",
+        "start": "2027-02-19T14:00",
+        "capacity": 15,
+        "booked": 3
+      }
+    ]
+  },
+  {
+    "id": "poltava-center",
+    "title": "Полтава: Корпусний сад і галушки",
+    "type": "walking",
+    "city": "Полтава",
+    "duration": 2,
+    "price": 330,
+    "languages": [
+      "uk",
+      "en"
+    ],
+    "rating": 4.7,
+    "reviews": 105,
+    "guideId": "iryna",
+    "image": "https://picsum.photos/seed/poltava-center/800/500",
+    "shortDescription": "Кругла площа, Біла альтанка та обід з полтавськими галушками.",
+    "description": "Кругла площа, Біла альтанка та обід з полтавськими галушками. Екскурсію проводить досвідчений гід бюро «Стежки». Група невелика, тому кожен встигне поставити запитання і зробити фото.",
+    "program": [
+      "Зустріч з гідом у точці старту",
+      "Прогулянка маршрутом з зупинками біля ключових пам’яток",
+      "Історії, легенди та цікаві факти",
+      "Час для фото та запитань"
+    ],
+    "startPoint": {
+      "name": "Корпусний сад",
+      "lat": 49.589,
+      "lng": 34.551
+    },
+    "sessions": [
+      {
+        "id": "poltava-center-1",
+        "start": "2026-12-15T10:00",
+        "capacity": 13,
+        "booked": 13
+      },
+      {
+        "id": "poltava-center-2",
+        "start": "2027-01-11T14:00",
+        "capacity": 20,
+        "booked": 18
+      },
+      {
+        "id": "poltava-center-3",
+        "start": "2027-02-01T14:00",
+        "capacity": 12,
+        "booked": 8
+      },
+      {
+        "id": "poltava-center-4",
+        "start": "2027-02-06T14:00",
+        "capacity": 17,
+        "booked": 5
+      },
+      {
+        "id": "poltava-center-5",
+        "start": "2027-02-10T18:00",
+        "capacity": 20,
+        "booked": 1
+      },
+      {
+        "id": "poltava-center-6",
+        "start": "2027-02-11T18:00",
+        "capacity": 19,
+        "booked": 18
+      },
+      {
+        "id": "poltava-center-7",
+        "start": "2027-02-15T18:00",
+        "capacity": 16,
+        "booked": 6
+      }
+    ]
+  },
+  {
+    "id": "sorochyntsi",
+    "title": "Великі Сорочинці: музей Гоголя",
+    "type": "museum",
+    "city": "Великі Сорочинці",
+    "duration": 2,
+    "price": 280,
+    "languages": [
+      "en"
+    ],
+    "rating": 4.1,
+    "reviews": 143,
+    "guideId": "andrii",
+    "image": "https://picsum.photos/seed/sorochyntsi/800/500",
+    "shortDescription": "Батьківщина письменника і місце знаменитого ярмарку.",
+    "description": "Батьківщина письменника і місце знаменитого ярмарку. Екскурсію проводить досвідчений гід бюро «Стежки». Група невелика, тому кожен встигне поставити запитання і зробити фото.",
+    "program": [
+      "Зустріч біля входу",
+      "Вхідні квитки включено у вартість",
+      "Екскурсія експозицією з гідом",
+      "Вільний час для самостійного огляду"
+    ],
+    "startPoint": {
+      "name": "Музей М. В. Гоголя",
+      "lat": 49.9672,
+      "lng": 33.9375
+    },
+    "sessions": [
+      {
+        "id": "sorochyntsi-1",
+        "start": "2026-12-25T11:00",
+        "capacity": 11,
+        "booked": 11
+      },
+      {
+        "id": "sorochyntsi-2",
+        "start": "2026-12-26T11:00",
+        "capacity": 23,
+        "booked": 7
+      },
+      {
+        "id": "sorochyntsi-3",
+        "start": "2027-01-03T13:30",
+        "capacity": 18,
+        "booked": 10
+      },
+      {
+        "id": "sorochyntsi-4",
+        "start": "2027-01-14T11:00",
+        "capacity": 19,
+        "booked": 18
+      },
+      {
+        "id": "sorochyntsi-5",
+        "start": "2027-01-15T13:30",
+        "capacity": 20,
+        "booked": 12
+      }
+    ]
+  }
+]

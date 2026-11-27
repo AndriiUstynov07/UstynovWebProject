@@ -2,6 +2,7 @@ import { lazy } from 'react';
 import { BrowserRouter, Route, Routes } from 'react-router-dom';
 import Layout from './components/Layout/Layout';
 import { PageMetaProvider } from './context/PageMetaContext';
+import { BookingsProvider } from './context/BookingsContext';
 
 // Сторінки завантажуються окремими частинами, щоб перший запуск був швидшим.
 const HomePage = lazy(() => import('./pages/HomePage'));
@@ -19,20 +20,22 @@ export default function App() {
   return (
     <BrowserRouter>
       <PageMetaProvider>
-        <Routes>
-          <Route element={<Layout />}>
-            <Route index element={<HomePage />} />
-            <Route path="about" element={<AboutPage />} />
-            <Route path="about/guides" element={<GuidesPage />} />
-            <Route path="gallery" element={<GalleryPage />} />
-            <Route path="excursions" element={<ExcursionsPage />} />
-            <Route path="excursions/:id" element={<ExcursionPage />} />
-            <Route path="schedule" element={<SchedulePage />} />
-            <Route path="my-calendar" element={<MyCalendarPage />} />
-            <Route path="contacts" element={<ContactsPage />} />
-            <Route path="*" element={<NotFoundPage />} />
-          </Route>
-        </Routes>
+        <BookingsProvider>
+          <Routes>
+            <Route element={<Layout />}>
+              <Route index element={<HomePage />} />
+              <Route path="about" element={<AboutPage />} />
+              <Route path="about/guides" element={<GuidesPage />} />
+              <Route path="gallery" element={<GalleryPage />} />
+              <Route path="excursions" element={<ExcursionsPage />} />
+              <Route path="excursions/:id" element={<ExcursionPage />} />
+              <Route path="schedule" element={<SchedulePage />} />
+              <Route path="my-calendar" element={<MyCalendarPage />} />
+              <Route path="contacts" element={<ContactsPage />} />
+              <Route path="*" element={<NotFoundPage />} />
+            </Route>
+          </Routes>
+        </BookingsProvider>
       </PageMetaProvider>
     </BrowserRouter>
   );

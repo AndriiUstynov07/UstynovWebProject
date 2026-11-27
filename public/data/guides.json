@@ -1,0 +1,67 @@
+[
+  {
+    "id": "olena",
+    "name": "Олена Коваль",
+    "languages": [
+      "uk",
+      "en"
+    ],
+    "experience": 9,
+    "bio": "Історикиня, авторка маршрутів Старим Києвом. Знає кожну кам’яницю на Подолі.",
+    "photo": "https://picsum.photos/seed/guide-olena/400/400"
+  },
+  {
+    "id": "taras",
+    "name": "Тарас Мельник",
+    "languages": [
+      "uk",
+      "pl"
+    ],
+    "experience": 12,
+    "bio": "Львів’янин у п’ятому поколінні. Веде кавові та підземні екскурсії.",
+    "photo": "https://picsum.photos/seed/guide-taras/400/400"
+  },
+  {
+    "id": "iryna",
+    "name": "Ірина Бондар",
+    "languages": [
+      "uk",
+      "en"
+    ],
+    "experience": 6,
+    "bio": "Мистецтвознавиця, розповідає про музеї так, що хочеться повернутися.",
+    "photo": "https://picsum.photos/seed/guide-iryna/400/400"
+  },
+  {
+    "id": "andrii",
+    "name": "Андрій Шевчук",
+    "languages": [
+      "uk"
+    ],
+    "experience": 15,
+    "bio": "Супроводжує автобусні тури Україною, знає найкращі місця для зупинок.",
+    "photo": "https://picsum.photos/seed/guide-andrii/400/400"
+  },
+  {
+    "id": "maria",
+    "name": "Марія Ткачук",
+    "languages": [
+      "uk",
+      "en"
+    ],
+    "experience": 7,
+    "bio": "Закохана в Одесу та Карпати, проводить святкові події та фестивалі.",
+    "photo": "https://picsum.photos/seed/guide-maria/400/400"
+  },
+  {
+    "id": "dmytro",
+    "name": "Дмитро Лисенко",
+    "languages": [
+      "uk",
+      "en"
+    ],
+    "experience": 4,
+    "bio": "Фотограф і гід, покаже місто з найкращих ракурсів.",
+    "photo": "https://picsum.photos/seed/guide-dmytro/400/400"
+  }
+]
