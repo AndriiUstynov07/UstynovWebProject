@@ -34,6 +34,8 @@ function normalizeExcursions(list) {
       const sessions = Array.isArray(item.sessions) ? item.sessions : [];
       return {
         ...item,
+        // Для карток потрібна легша мініатюра; якщо її немає, беремо основне фото.
+        thumb: item.thumb || item.image,
         price: Number(item.price) || 0,
         duration: Number(item.duration) || 0,
         rating: Number(item.rating) || 0,
@@ -49,7 +51,11 @@ function normalizeExcursions(list) {
 
 export const getExcursions = createCachedResource(`${DATA_URL}/excursions.json`, normalizeExcursions);
 export const getGuides = createCachedResource(`${DATA_URL}/guides.json`);
-export const getGallery = createCachedResource(`${DATA_URL}/gallery.json`);
+export const getGallery = createCachedResource(`${DATA_URL}/gallery.json`, (list) =>
+  list
+    .filter((item) => item && item.id && item.src)
+    .map((item) => ({ ...item, thumb: item.thumb || item.src })),
+);
 
 export async function getExcursionById(id) {
   const excursions = await getExcursions();

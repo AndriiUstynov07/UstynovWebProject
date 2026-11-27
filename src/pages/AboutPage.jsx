@@ -33,7 +33,11 @@ export default function AboutPage() {
             <Link to="/gallery">фото з екскурсій</Link>.
           </p>
         </div>
-        <SafeImage className="about__image" src="https://picsum.photos/seed/stezhky-team/800/600" alt="Команда бюро на екскурсії" />
+        <SafeImage
+          className="about__image"
+          src="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/St_Sophia_bell_tower_Kiev_dome_2018_G3.jpg/960px-St_Sophia_bell_tower_Kiev_dome_2018_G3.jpg"
+          alt="Дзвіниця Софійського собору в Києві"
+        />
       </div>
 
       <ul className="about__facts">

@@ -48,6 +48,14 @@ export default function Lightbox({ images, index, onClose, onChange }) {
           {image.title}
           <span>
             {index + 1} / {count} · оригінал {image.width}×{image.height}
+            {image.credit && (
+              <>
+                {' · '}
+                <a href={image.credit.page} target="_blank" rel="noreferrer">
+                  {image.credit.author}, {image.credit.license}
+                </a>
+              </>
+            )}
           </span>
         </figcaption>
       </figure>

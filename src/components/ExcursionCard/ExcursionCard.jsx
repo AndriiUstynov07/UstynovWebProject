@@ -11,7 +11,7 @@ function ExcursionCard({ excursion, nextSession, freeSeats }) {
   return (
     <article className="excursion-card card">
       <Link to={link} className="excursion-card__image-link" tabIndex={-1} aria-hidden="true">
-        <SafeImage className="excursion-card__image" src={excursion.image} alt="" />
+        <SafeImage className="excursion-card__image" src={excursion.thumb} alt="" />
         <span className={`excursion-card__badge excursion-card__badge--${excursion.type}`}>
           {EXCURSION_TYPES[excursion.type]}
         </span>

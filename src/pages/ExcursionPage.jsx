@@ -71,7 +71,18 @@ export default function ExcursionPage() {
   return (
     <div className="container page excursion">
       <div className="excursion__top">
-        <SafeImage className="excursion__image" src={excursion.image} alt={excursion.title} />
+        <figure className="excursion__figure">
+          <SafeImage className="excursion__image" src={excursion.image} alt={excursion.title} />
+          {excursion.imageCredit && (
+            <figcaption className="excursion__credit">
+              Фото:{' '}
+              <a href={excursion.imageCredit.page} target="_blank" rel="noreferrer">
+                {excursion.imageCredit.author}
+              </a>
+              , {excursion.imageCredit.license}
+            </figcaption>
+          )}
+        </figure>
 
         <div className="excursion__summary card">
           <span className="excursion__type">{EXCURSION_TYPES[excursion.type]}</span>

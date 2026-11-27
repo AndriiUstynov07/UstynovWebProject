@@ -58,7 +58,8 @@ export default function GalleryPage() {
               onClick={() => setOpenIndex(index)}
               aria-label={`Відкрити фото «${image.title}»`}
             >
-              <SafeImage className="gallery__image" src={image.src} alt={image.title} />
+              {/* У плитці — мініатюра 500px, оригінал відкривається лише в переглядачі */}
+              <SafeImage className="gallery__image" src={image.thumb} alt={image.title} />
               <span className="gallery__title">{image.title}</span>
             </button>
           </li>

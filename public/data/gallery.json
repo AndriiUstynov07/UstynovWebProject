@@ -1,128 +1,236 @@
 [
   {
     "id": "photo-1",
-    "title": "Софійська площа",
-    "width": 1200,
-    "height": 800,
-    "src": "https://picsum.photos/seed/gallery-1/1200/800"
+    "title": "Софійський собор",
+    "width": 6000,
+    "height": 4000,
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/80-391-0151_Kyiv_St.Sophia%27s_Cathedral_RB_18_2.jpg/500px-80-391-0151_Kyiv_St.Sophia%27s_Cathedral_RB_18_2.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/80-391-0151_Kyiv_St.Sophia%27s_Cathedral_RB_18_2.jpg/1280px-80-391-0151_Kyiv_St.Sophia%27s_Cathedral_RB_18_2.jpg",
+    "credit": {
+      "page": "https://commons.wikimedia.org/wiki/File:80-391-0151_Kyiv_St.Sophia%27s_Cathedral_RB_18_2.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Rbrechko"
+    }
   },
   {
     "id": "photo-2",
-    "title": "Подільські дворики",
-    "width": 600,
-    "height": 900,
-    "src": "https://picsum.photos/seed/gallery-2/600/900"
+    "title": "Вулиця на Подолі",
+    "width": 1620,
+    "height": 2160,
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/%D0%9A%D0%B8%D1%97%D0%B2._%D0%97%D0%B0%D1%85%D0%B0%D1%80%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D0%B2%D1%83%D0%BB%D0%B8%D1%86%D1%8F.JPG/500px-%D0%9A%D0%B8%D1%97%D0%B2._%D0%97%D0%B0%D1%85%D0%B0%D1%80%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D0%B2%D1%83%D0%BB%D0%B8%D1%86%D1%8F.JPG",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/%D0%9A%D0%B8%D1%97%D0%B2._%D0%97%D0%B0%D1%85%D0%B0%D1%80%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D0%B2%D1%83%D0%BB%D0%B8%D1%86%D1%8F.JPG/1280px-%D0%9A%D0%B8%D1%97%D0%B2._%D0%97%D0%B0%D1%85%D0%B0%D1%80%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D0%B2%D1%83%D0%BB%D0%B8%D1%86%D1%8F.JPG",
+    "credit": {
+      "page": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B8%D1%97%D0%B2._%D0%97%D0%B0%D1%85%D0%B0%D1%80%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D0%B2%D1%83%D0%BB%D0%B8%D1%86%D1%8F.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Ejensyd"
+    }
   },
   {
     "id": "photo-3",
-    "title": "Ранок над Дніпром",
-    "width": 1600,
-    "height": 600,
-    "src": "https://picsum.photos/seed/gallery-3/1600/600"
+    "title": "Світанок над Дніпром",
+    "width": 4000,
+    "height": 3000,
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Dnieper_River_in_Kiev%2C_sunrise%2C_2020.jpg/500px-Dnieper_River_in_Kiev%2C_sunrise%2C_2020.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Dnieper_River_in_Kiev%2C_sunrise%2C_2020.jpg/1280px-Dnieper_River_in_Kiev%2C_sunrise%2C_2020.jpg",
+    "credit": {
+      "page": "https://commons.wikimedia.org/wiki/File:Dnieper_River_in_Kiev,_sunrise,_2020.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Zinnsoldat"
+    }
   },
   {
     "id": "photo-4",
     "title": "Львівська ратуша",
-    "width": 500,
-    "height": 500,
-    "src": "https://picsum.photos/seed/gallery-4/500/500"
+    "width": 5838,
+    "height": 4518,
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/1_Market_Square%2C_Lviv_%2805%29.jpg/500px-1_Market_Square%2C_Lviv_%2805%29.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/1_Market_Square%2C_Lviv_%2805%29.jpg/1280px-1_Market_Square%2C_Lviv_%2805%29.jpg",
+    "credit": {
+      "page": "https://commons.wikimedia.org/wiki/File:1_Market_Square,_Lviv_(05).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Aeou"
+    }
   },
   {
     "id": "photo-5",
-    "title": "Кав’ярня на Вірменській",
-    "width": 900,
-    "height": 1400,
-    "src": "https://picsum.photos/seed/gallery-5/900/1400"
+    "title": "Вірменська вулиця, Львів",
+    "width": 2266,
+    "height": 3158,
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/4_Virmenska_Street%2C_Lviv_%2801%29.jpg/500px-4_Virmenska_Street%2C_Lviv_%2801%29.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/4_Virmenska_Street%2C_Lviv_%2801%29.jpg/1280px-4_Virmenska_Street%2C_Lviv_%2801%29.jpg",
+    "credit": {
+      "page": "https://commons.wikimedia.org/wiki/File:4_Virmenska_Street,_Lviv_(01).jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Aeou"
+    }
   },
   {
     "id": "photo-6",
-    "title": "Карпатська полонина",
-    "width": 1400,
-    "height": 1000,
-    "src": "https://picsum.photos/seed/gallery-6/1400/1000"
+    "title": "Закарпатські полонини",
+    "width": 1600,
+    "height": 1200,
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Okol%C3%AD_Hukliv%C3%A9ho_001.jpg/500px-Okol%C3%AD_Hukliv%C3%A9ho_001.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Okol%C3%AD_Hukliv%C3%A9ho_001.jpg/1280px-Okol%C3%AD_Hukliv%C3%A9ho_001.jpg",
+    "credit": {
+      "page": "https://commons.wikimedia.org/wiki/File:Okol%C3%AD_Hukliv%C3%A9ho_001.jpg",
+      "license": "CC BY-SA 3.0 cz",
+      "author": "Petr Adam Dohnálek"
+    }
   },
   {
     "id": "photo-7",
-    "title": "Водоспад Шипіт",
-    "width": 800,
-    "height": 1200,
-    "src": "https://picsum.photos/seed/gallery-7/800/1200"
+    "title": "Водоспад Шипіт узимку",
+    "width": 1050,
+    "height": 700,
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Shypit_Waterfall_in_winter.jpg/500px-Shypit_Waterfall_in_winter.jpg",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/9/99/Shypit_Waterfall_in_winter.jpg",
+    "credit": {
+      "page": "https://commons.wikimedia.org/wiki/File:Shypit_Waterfall_in_winter.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Marianna Popova"
+    }
   },
   {
     "id": "photo-8",
-    "title": "Кам’янецька фортеця",
-    "width": 2000,
-    "height": 900,
-    "src": "https://picsum.photos/seed/gallery-8/2000/900"
+    "title": "Кам’янець-Подільська фортеця",
+    "width": 3000,
+    "height": 1500,
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Kamianets-Podilskyi_Khmelnytska-castle-general_view_from_old_citi.jpg/500px-Kamianets-Podilskyi_Khmelnytska-castle-general_view_from_old_citi.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Kamianets-Podilskyi_Khmelnytska-castle-general_view_from_old_citi.jpg/1280px-Kamianets-Podilskyi_Khmelnytska-castle-general_view_from_old_citi.jpg",
+    "credit": {
+      "page": "https://commons.wikimedia.org/wiki/File:Kamianets-Podilskyi_Khmelnytska-castle-general_view_from_old_citi.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Viacheslav Galievskyi"
+    }
   },
   {
     "id": "photo-9",
-    "title": "Одеська набережна",
-    "width": 700,
-    "height": 700,
-    "src": "https://picsum.photos/seed/gallery-9/700/700"
+    "title": "Приморський бульвар, Одеса",
+    "width": 1000,
+    "height": 724,
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Odessa_primorsky_bulvar.jpg/500px-Odessa_primorsky_bulvar.jpg",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/0/09/Odessa_primorsky_bulvar.jpg",
+    "credit": {
+      "page": "https://commons.wikimedia.org/wiki/File:Odessa_primorsky_bulvar.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Romankravchuk"
+    }
   },
   {
     "id": "photo-10",
     "title": "Чернівецький університет",
-    "width": 1000,
-    "height": 600,
-    "src": "https://picsum.photos/seed/gallery-10/1000/600"
+    "width": 3264,
+    "height": 2448,
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/University_in_Chernivtsi_05.jpg/500px-University_in_Chernivtsi_05.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/University_in_Chernivtsi_05.jpg/1280px-University_in_Chernivtsi_05.jpg",
+    "credit": {
+      "page": "https://commons.wikimedia.org/wiki/File:University_in_Chernivtsi_05.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Visem"
+    }
   },
   {
     "id": "photo-11",
-    "title": "Софіївський парк",
-    "width": 640,
-    "height": 960,
-    "src": "https://picsum.photos/seed/gallery-11/640/960"
+    "title": "Парк «Софіївка»",
+    "width": 1920,
+    "height": 2560,
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/%D0%A3%D0%BC%D0%B0%D0%BD%D1%8C._%D0%9F%D0%B0%D1%80%D0%BA_%E2%80%9E%D0%A1%D0%BE%D1%84%D1%96%D1%97%D0%B2%D0%BA%D0%B0%22.20.jpg/500px-%D0%A3%D0%BC%D0%B0%D0%BD%D1%8C._%D0%9F%D0%B0%D1%80%D0%BA_%E2%80%9E%D0%A1%D0%BE%D1%84%D1%96%D1%97%D0%B2%D0%BA%D0%B0%22.20.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/%D0%A3%D0%BC%D0%B0%D0%BD%D1%8C._%D0%9F%D0%B0%D1%80%D0%BA_%E2%80%9E%D0%A1%D0%BE%D1%84%D1%96%D1%97%D0%B2%D0%BA%D0%B0%22.20.jpg/1280px-%D0%A3%D0%BC%D0%B0%D0%BD%D1%8C._%D0%9F%D0%B0%D1%80%D0%BA_%E2%80%9E%D0%A1%D0%BE%D1%84%D1%96%D1%97%D0%B2%D0%BA%D0%B0%22.20.jpg",
+    "credit": {
+      "page": "https://commons.wikimedia.org/wiki/File:%D0%A3%D0%BC%D0%B0%D0%BD%D1%8C._%D0%9F%D0%B0%D1%80%D0%BA_%E2%80%9E%D0%A1%D0%BE%D1%84%D1%96%D1%97%D0%B2%D0%BA%D0%B0%22.20.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Vlad2003"
+    }
   },
   {
     "id": "photo-12",
-    "title": "Різдвяний ярмарок",
-    "width": 1800,
-    "height": 1200,
-    "src": "https://picsum.photos/seed/gallery-12/1800/1200"
+    "title": "Новорічний Київ",
+    "width": 2500,
+    "height": 1667,
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Christmas_trees_in_Kyiv_2022_%2805%29.jpg/500px-Christmas_trees_in_Kyiv_2022_%2805%29.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Christmas_trees_in_Kyiv_2022_%2805%29.jpg/1280px-Christmas_trees_in_Kyiv_2022_%2805%29.jpg",
+    "credit": {
+      "page": "https://commons.wikimedia.org/wiki/File:Christmas_trees_in_Kyiv_2022_(05).jpg",
+      "license": "CC BY 4.0",
+      "author": "Kyiv City State Administration"
+    }
   },
   {
     "id": "photo-13",
     "title": "Вечірній Хрещатик",
-    "width": 1200,
-    "height": 800,
-    "src": "https://picsum.photos/seed/gallery-13/1200/800"
+    "width": 3264,
+    "height": 2448,
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Khreshchatyk_street_in_the_evening.jpg/500px-Khreshchatyk_street_in_the_evening.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Khreshchatyk_street_in_the_evening.jpg/1280px-Khreshchatyk_street_in_the_evening.jpg",
+    "credit": {
+      "page": "https://commons.wikimedia.org/wiki/File:Khreshchatyk_street_in_the_evening.jpg",
+      "license": "CC0",
+      "author": "Frunze103"
+    }
   },
   {
     "id": "photo-14",
     "title": "Личаківський цвинтар",
-    "width": 600,
-    "height": 900,
-    "src": "https://picsum.photos/seed/gallery-14/600/900"
+    "width": 3456,
+    "height": 4608,
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Lychakiv_Cemetery_03.jpg/500px-Lychakiv_Cemetery_03.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Lychakiv_Cemetery_03.jpg/1280px-Lychakiv_Cemetery_03.jpg",
+    "credit": {
+      "page": "https://commons.wikimedia.org/wiki/File:Lychakiv_Cemetery_03.jpg",
+      "license": "CC0",
+      "author": "Aschroet"
+    }
   },
   {
     "id": "photo-15",
-    "title": "Ужгородський замок",
-    "width": 1600,
-    "height": 600,
-    "src": "https://picsum.photos/seed/gallery-15/1600/600"
+    "title": "Мури Ужгородського замку",
+    "width": 4628,
+    "height": 1075,
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Panorama_of_Castle_Walls_-_Uzhhorod_-_Ukraine_%2836629621845%29_%282%29.jpg/500px-Panorama_of_Castle_Walls_-_Uzhhorod_-_Ukraine_%2836629621845%29_%282%29.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Panorama_of_Castle_Walls_-_Uzhhorod_-_Ukraine_%2836629621845%29_%282%29.jpg/1280px-Panorama_of_Castle_Walls_-_Uzhhorod_-_Ukraine_%2836629621845%29_%282%29.jpg",
+    "credit": {
+      "page": "https://commons.wikimedia.org/wiki/File:Panorama_of_Castle_Walls_-_Uzhhorod_-_Ukraine_(36629621845)_(2).jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "Adam Jones from Kelowna, BC, Canada"
+    }
   },
   {
     "id": "photo-16",
-    "title": "Пирогів",
-    "width": 500,
-    "height": 500,
-    "src": "https://picsum.photos/seed/gallery-16/500/500"
+    "title": "Церква в Пирогові",
+    "width": 3925,
+    "height": 2793,
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/St_Paraskeva_Church_in_the_Museum_of_Folk_Architecture_and_Ethnography_in_Pyrohiv._Kyiv%2C_Ukraine.jpg/500px-St_Paraskeva_Church_in_the_Museum_of_Folk_Architecture_and_Ethnography_in_Pyrohiv._Kyiv%2C_Ukraine.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/St_Paraskeva_Church_in_the_Museum_of_Folk_Architecture_and_Ethnography_in_Pyrohiv._Kyiv%2C_Ukraine.jpg/1280px-St_Paraskeva_Church_in_the_Museum_of_Folk_Architecture_and_Ethnography_in_Pyrohiv._Kyiv%2C_Ukraine.jpg",
+    "credit": {
+      "page": "https://commons.wikimedia.org/wiki/File:St_Paraskeva_Church_in_the_Museum_of_Folk_Architecture_and_Ethnography_in_Pyrohiv._Kyiv,_Ukraine.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Ввласенко"
+    }
   },
   {
     "id": "photo-17",
-    "title": "Високий замок",
-    "width": 900,
-    "height": 1400,
-    "src": "https://picsum.photos/seed/gallery-17/900/1400"
+    "title": "Руїни Високого замку",
+    "width": 1200,
+    "height": 900,
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/High_Castle_Lviv_Ruins.jpg/500px-High_Castle_Lviv_Ruins.jpg",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/c/cc/High_Castle_Lviv_Ruins.jpg",
+    "credit": {
+      "page": "https://commons.wikimedia.org/wiki/File:High_Castle_Lviv_Ruins.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User:VargaA"
+    }
   },
   {
     "id": "photo-18",
     "title": "Потьомкінські сходи",
-    "width": 1400,
-    "height": 1000,
-    "src": "https://picsum.photos/seed/gallery-18/1400/1000"
+    "width": 1024,
+    "height": 768,
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/%D0%9F%D0%BE%D1%82%D1%8C%D0%BE%D0%BC%D0%BA%D1%96%D0%BD%D1%81%D1%8C%D0%BA%D1%96_%D1%81%D1%85%D1%96%D0%B4%D1%86%D1%96%2C_Potemkin_Stairs_%2811378021554%29.jpg/500px-%D0%9F%D0%BE%D1%82%D1%8C%D0%BE%D0%BC%D0%BA%D1%96%D0%BD%D1%81%D1%8C%D0%BA%D1%96_%D1%81%D1%85%D1%96%D0%B4%D1%86%D1%96%2C_Potemkin_Stairs_%2811378021554%29.jpg",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/c/cb/%D0%9F%D0%BE%D1%82%D1%8C%D0%BE%D0%BC%D0%BA%D1%96%D0%BD%D1%81%D1%8C%D0%BA%D1%96_%D1%81%D1%85%D1%96%D0%B4%D1%86%D1%96%2C_Potemkin_Stairs_%2811378021554%29.jpg",
+    "credit": {
+      "page": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%BE%D1%82%D1%8C%D0%BE%D0%BC%D0%BA%D1%96%D0%BD%D1%81%D1%8C%D0%BA%D1%96_%D1%81%D1%85%D1%96%D0%B4%D1%86%D1%96,_Potemkin_Stairs_(11378021554).jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "Clay Gilliland"
+    }
   }
 ]

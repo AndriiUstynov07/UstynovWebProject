@@ -40,6 +40,10 @@
   opacity: 0.7;
 }
 
+.lightbox__caption a {
+  color: inherit;
+}
+
 .lightbox__close,
 .lightbox__nav {
   position: absolute;

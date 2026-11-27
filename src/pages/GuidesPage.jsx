@@ -3,10 +3,16 @@ import useAsync from '../hooks/useAsync';
 import { getGuides } from '../services/dataService';
 import Loader from '../components/common/Loader';
 import ErrorMessage from '../components/common/ErrorMessage';
-import SafeImage from '../components/common/SafeImage';
 import { LANGUAGES } from '../config/dictionaries';
 import { plural } from '../utils/format';
 import './GuidesPage.css';
+
+const getInitials = (name) =>
+  name
+    .split(' ')
+    .map((part) => part[0])
+    .join('')
+    .slice(0, 2);
 
 export default function GuidesPage() {
   usePageMeta('Наші гіди', [{ label: 'Про бюро', to: '/about' }, { label: 'Наші гіди' }]);
@@ -21,7 +27,9 @@ export default function GuidesPage() {
       <ul className="guides">
         {(data || []).map((guide) => (
           <li key={guide.id} className="guides__item card">
-            <SafeImage className="guides__photo" src={guide.photo} alt={guide.name} />
+            <span className="guides__avatar" aria-hidden="true">
+              {getInitials(guide.name)}
+            </span>
             <div className="guides__body">
               <h2 className="guides__name">{guide.name}</h2>
               <p className="guides__meta">
