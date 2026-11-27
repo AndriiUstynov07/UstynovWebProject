@@ -1,0 +1,58 @@
+.gallery__search {
+  max-width: 360px;
+  margin-bottom: 20px;
+}
+
+.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* Мініатюри завжди 300×300, незалежно від розміру оригіналу.
+   На дуже вузьких екранах плитка зменшується, щоб не було горизонтального скролу. */
+.gallery__item {
+  width: 300px;
+  max-width: 100%;
+  aspect-ratio: 1 / 1;
+}
+
+.gallery__button {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  overflow: hidden;
+  border: none;
+  border-radius: var(--radius);
+  background: var(--color-primary-light);
+  cursor: zoom-in;
+}
+
+.gallery__image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s;
+}
+
+.gallery__button:hover .gallery__image {
+  transform: scale(1.05);
+}
+
+.gallery__title {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 24px 12px 10px;
+  background: linear-gradient(transparent, rgba(0, 0, 0, 0.7));
+  color: #fff;
+  font-weight: 600;
+  text-align: left;
+}
