@@ -1,0 +1,115 @@
+.calendar {
+  padding: 16px;
+}
+
+.calendar__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.calendar__title {
+  margin: 0;
+  font-size: 20px;
+}
+
+.calendar__nav {
+  width: 38px;
+  height: 38px;
+  border: 1px solid var(--color-border);
+  border-radius: 50%;
+  background: var(--color-surface);
+  font-size: 22px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.calendar__nav:hover {
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+}
+
+.calendar__grid {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 4px;
+}
+
+.calendar__weekday {
+  padding: 4px;
+  font-size: 13px;
+  font-weight: 600;
+  text-align: center;
+  color: var(--color-muted);
+}
+
+.calendar__day {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  min-width: 0;
+  min-height: 92px;
+  padding: 6px;
+  border-radius: var(--radius-small);
+  background: var(--color-bg);
+}
+
+.calendar__day--outside {
+  opacity: 0.45;
+}
+
+.calendar__day--today {
+  box-shadow: inset 0 0 0 2px var(--color-accent);
+}
+
+.calendar__date {
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.calendar__event {
+  display: block;
+  overflow: hidden;
+  padding: 2px 6px;
+  border-radius: 4px;
+  background: var(--color-primary);
+  color: #fff;
+  font-size: 12px;
+  text-decoration: none;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.calendar__event:hover {
+  background: var(--color-primary-dark);
+}
+
+/* На телефонах замість назв — кольорова позначка зайнятого дня */
+@media (max-width: 640px) {
+  .calendar {
+    padding: 10px;
+  }
+
+  .calendar__day {
+    min-height: 48px;
+    align-items: center;
+    padding: 4px 2px;
+  }
+
+  .calendar__day--busy {
+    background: var(--color-primary-light);
+  }
+
+  .calendar__event {
+    width: 8px;
+    height: 8px;
+    padding: 0;
+    border-radius: 50%;
+  }
+
+  .calendar__event-time,
+  .calendar__event-title {
+    display: none;
+  }
+}

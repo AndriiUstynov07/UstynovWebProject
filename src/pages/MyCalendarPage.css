@@ -1,0 +1,47 @@
+.my-calendar__section {
+  margin-top: 28px;
+}
+
+.my-bookings {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.my-bookings__item {
+  display: grid;
+  grid-template-columns: 170px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 16px;
+  padding: 12px 16px;
+}
+
+.my-bookings__date,
+.my-bookings__info {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.my-bookings__info a {
+  font-weight: 600;
+}
+
+.my-bookings__info span {
+  font-size: 14px;
+  color: var(--color-muted);
+}
+
+@media (max-width: 640px) {
+  .my-bookings__item {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+
+  .my-bookings__item .btn {
+    justify-self: start;
+  }
+}
