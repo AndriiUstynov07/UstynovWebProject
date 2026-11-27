@@ -1,0 +1,38 @@
+.seats {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 150px;
+  font-size: 14px;
+}
+
+.seats__bar {
+  display: block;
+  height: 6px;
+  overflow: hidden;
+  border-radius: 3px;
+  background: var(--color-border);
+}
+
+.seats__fill {
+  display: block;
+  height: 100%;
+  background: var(--color-primary);
+}
+
+.seats--low .seats__text {
+  color: #b5562b;
+  font-weight: 600;
+}
+
+.seats--low .seats__fill {
+  background: var(--color-accent);
+}
+
+.seats--full .seats__text {
+  color: var(--color-danger);
+}
+
+.seats--full .seats__fill {
+  background: var(--color-danger);
+}

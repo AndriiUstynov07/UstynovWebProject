@@ -1,0 +1,19 @@
+.map-view {
+  position: relative;
+  z-index: 0;
+  overflow: hidden;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.map-view__map {
+  width: 100%;
+  height: 360px;
+}
+
+.map-view__error {
+  padding: 16px;
+  border-radius: var(--radius);
+  background: var(--color-danger-light);
+  color: var(--color-danger);
+}
