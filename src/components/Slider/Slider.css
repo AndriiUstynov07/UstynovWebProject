@@ -1,6 +1,6 @@
 .slider {
   position: relative;
-  height: clamp(130px, 24vh, 240px);
+  height: var(--slider-height);
   overflow: hidden;
   background: var(--color-primary-dark);
 }
@@ -115,10 +115,6 @@
 }
 
 @media (max-height: 500px) {
-  .slider {
-    height: 90px;
-  }
-
   .slider__text {
     display: none;
   }
