@@ -17,7 +17,6 @@
   --shadow-strong: 0 8px 24px rgba(20, 40, 35, 0.16);
 
   --font-main: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
-  --content-max-width: 1200px;
   --gutter: 24px;
 }
 
@@ -80,7 +79,6 @@ textarea {
 
 .container {
   width: 100%;
-  max-width: var(--content-max-width);
   margin: 0 auto;
   padding: 0 var(--gutter);
 }
