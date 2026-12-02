@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { useCallback, useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { usePageMeta } from '../context/PageMetaContext';
 import { getFreeSeats, useBookings } from '../context/BookingsContext';
@@ -24,16 +24,9 @@ export default function SchedulePage() {
   const { data, loading, error, reload } = useAsync(getExcursions, []);
   const { seatsBySession } = useBookings();
   const [params, setParams] = useUrlParams(DEFAULT_PARAMS);
-  const [search, setSearch] = useState(params.q);
-  const query = useDebounce(search, 300);
+  // Поле пошуку оновлюється миттєво, а фільтрація — з невеликою затримкою.
+  const query = useDebounce(params.q, 300);
   const [selected, setSelected] = useState(null);
-
-  // Записуємо запит в URL лише коли змінився введений текст.
-  const urlQueryRef = useRef(params.q);
-  urlQueryRef.current = params.q;
-  useEffect(() => {
-    if (query !== urlQueryRef.current) setParams({ q: query, page: 1 }, { replace: true });
-  }, [query, setParams]);
 
   // Усі майбутні сеанси всіх екскурсій одним списком, відсортовані за часом.
   const allSessions = useMemo(() => {
@@ -48,14 +41,14 @@ export default function SchedulePage() {
   }, [data]);
 
   const filtered = useMemo(() => {
-    const q = params.q.trim().toLowerCase();
+    const q = query.trim().toLowerCase();
     return allSessions.filter(({ excursion, session, searchText }) => {
       if (q && !searchText.includes(q) && !excursion.city.toLowerCase().includes(q)) return false;
       if (params.type && excursion.type !== params.type) return false;
       if (params.from && toDayKey(session.startDate) < params.from) return false;
       return true;
     });
-  }, [allSessions, params.q, params.type, params.from]);
+  }, [allSessions, query, params.type, params.from]);
 
   const { pageItems, page, totalPages } = paginate(filtered, Number(params.page) || 1, PAGE_SIZE);
   const closeModal = useCallback(() => setSelected(null), []);
@@ -74,8 +67,9 @@ export default function SchedulePage() {
             className="field__input"
             type="search"
             placeholder="Назва або місто"
-            value={search}
-            onChange={(event) => setSearch(event.target.value)}
+            value={params.q}
+            maxLength={100}
+            onChange={(event) => setParams({ q: event.target.value, page: 1 }, { replace: true })}
           />
         </div>
         <div className="field">

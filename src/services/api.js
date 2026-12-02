@@ -13,26 +13,21 @@ const DEFAULT_TIMEOUT = 10000;
  * Завантажує JSON з обробкою мережевих помилок, кодів відповіді та тайм-ауту.
  * Повідомлення в ApiError одразу придатні для показу користувачу.
  */
-export async function fetchJson(url, { timeout = DEFAULT_TIMEOUT, signal } = {}) {
+export async function fetchJson(url, { timeout = DEFAULT_TIMEOUT } = {}) {
   const controller = new AbortController();
-  const timer = setTimeout(() => controller.abort(new DOMException('Timeout', 'TimeoutError')), timeout);
-  const onExternalAbort = () => controller.abort(signal.reason);
-  signal?.addEventListener('abort', onExternalAbort);
+  const timer = setTimeout(() => controller.abort(), timeout);
 
   let response;
   try {
     response = await fetch(url, { signal: controller.signal });
   } catch (error) {
-    if (signal?.aborted) {
-      throw error;
-    }
-    if (error?.name === 'TimeoutError' || controller.signal.reason?.name === 'TimeoutError') {
+    // Запит перериває лише наш таймер, тож aborted означає тайм-аут.
+    if (controller.signal.aborted) {
       throw new ApiError('Сервер не відповідає. Перевірте з’єднання та спробуйте ще раз.', { cause: error });
     }
     throw new ApiError('Не вдалося з’єднатися з сервером. Перевірте інтернет.', { cause: error });
   } finally {
     clearTimeout(timer);
-    signal?.removeEventListener('abort', onExternalAbort);
   }
 
   if (!response.ok) {

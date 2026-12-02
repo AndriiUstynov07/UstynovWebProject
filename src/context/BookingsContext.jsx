@@ -1,4 +1,4 @@
-import { createContext, useCallback, useContext, useEffect, useMemo, useState } from 'react';
+import { createContext, useCallback, useContext, useMemo, useState } from 'react';
 import { readJson, writeJson } from '../services/storage';
 
 const STORAGE_KEY = 'stezhky.bookings';
@@ -11,6 +11,13 @@ function loadBookings() {
   return Array.isArray(stored) ? stored.filter((b) => b && b.id && b.sessionId) : [];
 }
 
+/** Скільки місць користувач зайняв на кожному сеансі: Map(sessionId → кількість). */
+function countSeats(bookings) {
+  const map = new Map();
+  bookings.forEach((b) => map.set(b.sessionId, (map.get(b.sessionId) || 0) + b.seats));
+  return map;
+}
+
 /** Кількість вільних місць з урахуванням записів поточного користувача. */
 export function getFreeSeats(session, seatsBySession) {
   const taken = session.booked + (seatsBySession.get(session.id) || 0);
@@ -20,20 +27,7 @@ export function getFreeSeats(session, seatsBySession) {
 export function BookingsProvider({ children }) {
   const [bookings, setBookings] = useState(loadBookings);
 
-  // Синхронізація між вкладками браузера.
-  useEffect(() => {
-    const onStorage = (event) => {
-      if (event.key === STORAGE_KEY) setBookings(loadBookings());
-    };
-    window.addEventListener('storage', onStorage);
-    return () => window.removeEventListener('storage', onStorage);
-  }, []);
-
-  const seatsBySession = useMemo(() => {
-    const map = new Map();
-    bookings.forEach((b) => map.set(b.sessionId, (map.get(b.sessionId) || 0) + b.seats));
-    return map;
-  }, [bookings]);
+  const seatsBySession = useMemo(() => countSeats(bookings), [bookings]);
 
   const save = useCallback((next) => {
     if (!writeJson(STORAGE_KEY, next)) {
@@ -51,7 +45,9 @@ export function BookingsProvider({ children }) {
       if (session.startDate <= new Date()) {
         throw new Error('Цей сеанс уже розпочався, запис закрито.');
       }
-      const free = getFreeSeats(session, seatsBySession);
+      // Беремо свіжий список зі сховища: його могла змінити інша вкладка.
+      const saved = loadBookings();
+      const free = getFreeSeats(session, countSeats(saved));
       if (count > free) {
         throw new Error(
           free === 0 ? 'На жаль, вільних місць не залишилось.' : `Залишилось лише ${free} вільних місць.`,
@@ -71,15 +67,15 @@ export function BookingsProvider({ children }) {
         phone: phone.trim(),
         createdAt: new Date().toISOString(),
       };
-      save([...bookings, booking]);
+      save([...saved, booking]);
       return booking;
     },
-    [bookings, seatsBySession, save],
+    [save],
   );
 
   const cancel = useCallback(
-    (bookingId) => save(bookings.filter((b) => b.id !== bookingId)),
-    [bookings, save],
+    (bookingId) => save(loadBookings().filter((b) => b.id !== bookingId)),
+    [save],
   );
 
   const value = useMemo(

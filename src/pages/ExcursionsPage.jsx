@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useRef, useState } from 'react';
+import { useMemo, useRef } from 'react';
 import { usePageMeta } from '../context/PageMetaContext';
 import useExcursionItems from '../hooks/useExcursionItems';
 import useUrlParams from '../hooks/useUrlParams';
@@ -36,26 +36,8 @@ export default function ExcursionsPage() {
   );
 
   // Поле пошуку оновлюється миттєво, а фільтрація — з невеликою затримкою.
-  const [search, setSearch] = useState(params.q);
-  const debouncedSearch = useDebounce(search, 300);
-  const urlQueryRef = useRef(params.q);
-  urlQueryRef.current = params.q;
-  const debouncedRef = useRef(debouncedSearch);
-  debouncedRef.current = debouncedSearch;
-
-  // Якщо запит змінився ззовні (пошук у шапці, кнопка «Назад»), оновлюємо поле.
-  // Власні зміни з поля пошуку не чіпаємо, щоб не стерти те, що користувач ще друкує.
-  useEffect(() => {
-    if (params.q !== debouncedRef.current) {
-      setSearch(params.q);
-    }
-  }, [params.q]);
-
-  useEffect(() => {
-    if (debouncedSearch !== urlQueryRef.current) {
-      setParams({ q: debouncedSearch, page: 1 }, { replace: true });
-    }
-  }, [debouncedSearch, setParams]);
+  const q = useDebounce(params.q, 300);
+  const handleSearchChange = (value) => setParams({ q: value, page: 1 }, { replace: true });
 
   const cities = useMemo(
     () => [...new Set(excursions.map((e) => e.city))].sort((a, b) => a.localeCompare(b, 'uk')),
@@ -63,7 +45,7 @@ export default function ExcursionsPage() {
   );
 
   // Фільтруємо лише при зміні даних або самих фільтрів, а не сторінки чи сортування.
-  const { q, type, city, lang, maxPrice, available } = params;
+  const { type, city, lang, maxPrice, available } = params;
   const filters = useMemo(
     () => ({ q, type, city, lang, maxPrice, available }),
     [q, type, city, lang, maxPrice, available],
@@ -75,7 +57,6 @@ export default function ExcursionsPage() {
   const handleFilterChange = (key, value) => setParams({ [key]: value, page: 1 });
 
   const handleReset = () => {
-    setSearch('');
     setParams({ q: '', type: '', city: '', lang: '', maxPrice: '', available: '', page: 1 });
   };
 
@@ -89,8 +70,8 @@ export default function ExcursionsPage() {
       <h1>{typeLabel ? `${typeLabel} екскурсії` : 'Каталог екскурсій'}</h1>
 
       <ExcursionFilters
-        search={search}
-        onSearchChange={setSearch}
+        search={params.q}
+        onSearchChange={handleSearchChange}
         filters={params}
         cities={cities}
         onChange={handleFilterChange}
