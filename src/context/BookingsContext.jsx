@@ -65,7 +65,6 @@ export function BookingsProvider({ children }) {
         price: excursion.price * count,
         name: name.trim(),
         phone: phone.trim(),
-        createdAt: new Date().toISOString(),
       };
       save([...saved, booking]);
       return booking;
